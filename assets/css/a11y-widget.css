@@ -26,37 +26,36 @@
     }
 }
 
-/* Botón flotante inferior derecho (Píldora Institucional UNED) */
+/* Botón flotante inferior derecho */
 .a11y-widget-toggle {
     position: fixed;
     bottom: 20px;
     right: 20px;
-    height: 52px;
-    padding: 0 1.15rem 0 0.9rem;
-    border-radius: 50px;
-    background: var(--color-primary, #0D3996);
+    height: 48px;
+    padding: 0 1.05rem 0 0.85rem;
+    border-radius: 8px;
+    background: var(--uned-navy, #0C2558);
     color: #ffffff;
-    border: 2.5px solid var(--color-accent, #FBB92C);
-    font-family: var(--font-heading, 'Kanit', sans-serif);
+    border: 2px solid #ffffff;
+    font-family: var(--font-heading, 'Titillium Web', Arial, sans-serif);
     font-size: 0.92rem;
     font-weight: 700;
     cursor: pointer;
     z-index: 9998;
-    box-shadow: 0 10px 28px rgba(7, 38, 110, 0.38);
+    box-shadow: 0 8px 24px rgba(12, 37, 88, 0.35);
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .a11y-widget-toggle:hover {
-    background: var(--color-primary-dark, #07266E);
-    transform: translateY(-2px);
-    box-shadow: 0 14px 32px rgba(7, 38, 110, 0.48);
+    background: var(--uned-blue, #163E8F);
+    box-shadow: 0 10px 28px rgba(12, 37, 88, 0.45);
 }
 
 .a11y-toggle-icon {
-    font-size: 1.3rem;
+    font-size: 1.2rem;
     line-height: 1;
     display: inline-flex;
     align-items: center;
@@ -70,11 +69,11 @@
     min-width: 22px;
     height: 22px;
     padding: 0 6px;
-    border-radius: 50px;
-    background: var(--color-accent, #FBB92C);
-    color: var(--color-primary-dark, #07266E);
-    font-size: 0.75rem;
-    font-weight: 800;
+    border-radius: 999px;
+    background: #ffffff;
+    color: var(--uned-navy, #0C2558);
+    font-size: 0.78rem;
+    font-weight: 700;
     line-height: 1;
 }
 
@@ -85,20 +84,20 @@
 /* Panel desplegable de herramientas asistivas */
 .a11y-panel {
     position: fixed;
-    bottom: 84px;
+    bottom: 78px;
     right: 20px;
     width: 372px;
     max-width: calc(100vw - 24px);
-    max-height: calc(100vh - 108px);
+    max-height: calc(100vh - 104px);
     overflow-y: auto;
     background: #ffffff;
-    color: var(--color-gray-900, #0F172A);
-    border: 2px solid var(--color-primary, #0D3996);
-    border-top: 5px solid var(--color-accent, #FBB92C);
-    border-radius: 16px;
+    color: var(--text-primary, #1E293B);
+    border: 2px solid var(--uned-blue, #163E8F);
+    border-top: 5px solid var(--uned-navy, #0C2558);
+    border-radius: 12px;
     padding: 1.15rem 1.2rem;
     z-index: 9999;
-    box-shadow: 0 22px 54px rgba(7, 38, 110, 0.3);
+    box-shadow: 0 20px 48px rgba(12, 37, 88, 0.28);
 }
 
 .a11y-panel[hidden] {
@@ -112,36 +111,35 @@
     gap: 0.5rem;
     margin-bottom: 0.8rem;
     padding-bottom: 0.6rem;
-    border-bottom: 1px solid var(--color-neutral-border, #E2E5EA);
+    border-bottom: 1px solid var(--border-subtle, #CBD5E1);
 }
 
 .a11y-panel-title {
-    font-family: var(--font-heading, 'Kanit', sans-serif);
-    color: var(--color-primary-dark, #07266E);
-    font-size: 1rem;
+    font-family: var(--font-heading, 'Titillium Web', Arial, sans-serif);
+    color: var(--uned-navy, #0C2558);
+    font-size: 1.02rem;
     font-weight: 700;
     margin: 0;
 }
 
 .a11y-close-btn {
-    background: var(--color-gray-100, #F1F5F9);
-    border: 1px solid var(--color-neutral-border, #E2E5EA);
-    border-radius: 8px;
-    width: 34px;
-    height: 34px;
+    background: var(--surface-muted, #F5F7FA);
+    border: 1.5px solid var(--border-control, #64748B);
+    border-radius: 6px;
+    width: 36px;
+    height: 36px;
     font-size: 1rem;
     font-weight: 700;
     cursor: pointer;
-    color: var(--color-gray-800, #1E293B);
+    color: var(--text-primary, #1E293B);
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    transition: background-color 0.15s ease;
 }
 
 .a11y-close-btn:hover {
-    background: var(--color-primary-soft, #EEF4FC);
-    color: var(--color-primary, #0D3996);
+    background: var(--uned-blue-soft, #EDF2FA);
+    color: var(--uned-blue, #163E8F);
 }
 
 /* Control de escala de texto */
@@ -160,34 +158,34 @@
 }
 
 .a11y-btn {
-    background: var(--color-gray-50, #F8FAFC);
-    border: 1.5px solid var(--color-neutral-border, #E2E5EA);
-    border-radius: 9px;
+    background: var(--surface-muted, #F5F7FA);
+    border: 1.5px solid var(--border-control, #64748B);
+    border-radius: 8px;
     padding: 0.55rem 0.65rem;
-    font-family: var(--font-heading, 'Kanit', sans-serif);
-    font-size: 0.8rem;
+    font-family: var(--font-heading, 'Titillium Web', Arial, sans-serif);
+    font-size: 0.84rem;
     font-weight: 600;
-    color: var(--color-gray-800, #1E293B);
+    color: var(--text-primary, #1E293B);
     cursor: pointer;
     text-align: left;
     display: flex;
     align-items: center;
     gap: 0.4rem;
     line-height: 1.25;
-    min-height: 40px;
+    min-height: 42px;
     transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .a11y-btn:hover {
-    background: var(--color-primary-soft, #EEF4FC);
-    border-color: var(--color-primary, #0D3996);
+    background: var(--uned-blue-soft, #EDF2FA);
+    border-color: var(--uned-blue, #163E8F);
 }
 
 .a11y-btn.active,
 .a11y-btn[aria-pressed="true"] {
-    background: var(--color-primary, #0D3996);
+    background: var(--uned-blue, #163E8F);
     color: #ffffff;
-    border-color: var(--color-primary, #0D3996);
+    border-color: var(--uned-blue, #163E8F);
 }
 
 .a11y-btn-center {
@@ -201,20 +199,20 @@
 
 /* Atajos desplegables dentro del panel */
 .a11y-shortcuts-details {
-    background: var(--color-gray-50, #F8FAFC);
-    border: 1px solid var(--color-neutral-border, #E2E5EA);
-    border-radius: 9px;
-    padding: 0.5rem 0.7rem;
+    background: var(--surface-muted, #F5F7FA);
+    border: 1px solid var(--border-subtle, #CBD5E1);
+    border-radius: 8px;
+    padding: 0.55rem 0.75rem;
     margin-bottom: 0.75rem;
-    font-size: 0.78rem;
-    color: var(--color-gray-700, #334155);
+    font-size: 0.82rem;
+    color: var(--text-secondary, #334155);
 }
 
 .a11y-shortcuts-details summary {
     cursor: pointer;
-    font-family: var(--font-heading, 'Kanit', sans-serif);
-    font-weight: 600;
-    color: var(--color-primary-dark, #07266E);
+    font-family: var(--font-heading, 'Titillium Web', Arial, sans-serif);
+    font-weight: 700;
+    color: var(--uned-navy, #0C2558);
 }
 
 .a11y-shortcuts-list {
@@ -222,17 +220,17 @@
     margin-top: 0.45rem;
     padding: 0;
     display: grid;
-    gap: 0.3rem;
+    gap: 0.35rem;
 }
 
 .a11y-shortcuts-list kbd {
     background: #ffffff;
-    border: 1px solid #cbd5e1;
+    border: 1px solid var(--border-control, #64748B);
     border-radius: 4px;
     padding: 0.05rem 0.35rem;
     font-family: var(--font-mono, monospace);
-    font-size: 0.74rem;
-    color: var(--color-gray-900, #0F172A);
+    font-size: 0.78rem;
+    color: var(--text-primary, #1E293B);
 }
 
 .a11y-panel-footer {
@@ -241,36 +239,32 @@
     align-items: center;
     gap: 0.5rem;
     padding-top: 0.65rem;
-    border-top: 1px solid var(--color-neutral-border, #E2E5EA);
+    border-top: 1px solid var(--border-subtle, #CBD5E1);
     flex-wrap: wrap;
 }
 
 .a11y-reset-btn {
-    font-size: 0.8rem;
-    font-family: var(--font-heading, 'Kanit', sans-serif);
+    font-size: 0.84rem;
+    font-family: var(--font-heading, 'Titillium Web', Arial, sans-serif);
     font-weight: 700;
-    color: var(--color-primary, #0D3996);
+    color: var(--uned-blue, #163E8F);
     background: none;
     border: none;
-    padding: 0.25rem 0.35rem;
+    padding: 0.3rem 0.4rem;
     cursor: pointer;
     border-radius: 6px;
+    text-decoration: underline;
 }
 
 .a11y-reset-btn:hover {
-    text-decoration: underline;
-    background: var(--color-primary-soft, #EEF4FC);
+    background: var(--uned-blue-soft, #EDF2FA);
 }
 
 .a11y-statement-link {
-    font-size: 0.8rem;
-    font-family: var(--font-heading, 'Kanit', sans-serif);
+    font-size: 0.84rem;
+    font-family: var(--font-heading, 'Titillium Web', Arial, sans-serif);
     font-weight: 700;
-    color: var(--color-primary-dark, #07266E);
-    text-decoration: none;
-}
-
-.a11y-statement-link:hover {
+    color: var(--uned-navy, #0C2558);
     text-decoration: underline;
 }
 
@@ -281,9 +275,9 @@
     right: 0;
     top: 40vh;
     height: 40px;
-    background: rgba(251, 185, 44, 0.22);
-    border-top: 2px solid #FBB92C;
-    border-bottom: 2px solid #0D3996;
+    background: rgba(22, 62, 143, 0.14);
+    border-top: 2px solid #163E8F;
+    border-bottom: 2px solid #0C2558;
     pointer-events: none;
     z-index: 9997;
     display: none;
@@ -301,8 +295,7 @@
 html.a11y-font-lg { font-size: 115% !important; }
 html.a11y-font-xl { font-size: 130% !important; }
 
-/* 2. Modo Monocromático: aplicado a contenedores de contenido (NO a html)
-      para no romper position:fixed del botón flotante, panel ni regla de lectura */
+/* 2. Modo Monocromático */
 html.a11y-grayscale header,
 html.a11y-grayscale main,
 html.a11y-grayscale footer {
@@ -322,7 +315,7 @@ html.a11y-dyslexia h1,
 html.a11y-dyslexia h2,
 html.a11y-dyslexia h3,
 html.a11y-dyslexia h4 {
-    font-family: 'OpenDyslexic', 'Comic Sans MS', 'Trebuchet MS', Arial, sans-serif !important;
+    font-family: 'OpenDyslexic', 'Trebuchet MS', Arial, sans-serif !important;
     letter-spacing: 0.05em !important;
     word-spacing: 0.1em !important;
 }
@@ -337,6 +330,7 @@ html.a11y-spacing th {
     letter-spacing: 0.06em !important;
     word-spacing: 0.12em !important;
 }
+
 html.a11y-spacing p {
     margin-bottom: 1.25em !important;
 }
@@ -345,7 +339,6 @@ html.a11y-spacing p {
 html.a11y-highlight-links a {
     text-decoration: underline !important;
     text-decoration-thickness: 3px !important;
-    text-decoration-color: #FBB92C !important;
     text-underline-offset: 3px !important;
     font-weight: 700 !important;
 }
@@ -363,67 +356,71 @@ html.a11y-reduce-motion *::after {
 /* 7. Cursor Grande de Alto Contraste */
 html.a11y-big-cursor,
 html.a11y-big-cursor body {
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M4 3L4 30L12 22L18 33L22 31L16 20L27 20Z' fill='%2307266E' stroke='%23FBB92C' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, auto !important;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M4 3L4 30L12 22L18 33L22 31L16 20L27 20Z' fill='%230C2558' stroke='%23FFFFFF' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, auto !important;
 }
+
 html.a11y-big-cursor a,
 html.a11y-big-cursor button,
 html.a11y-big-cursor summary,
 html.a11y-big-cursor label {
-    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M4 3L4 30L12 22L18 33L22 31L16 20L27 20Z' fill='%23FBB92C' stroke='%2307266E' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, pointer !important;
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Cpath d='M4 3L4 30L12 22L18 33L22 31L16 20L27 20Z' fill='%23FFD700' stroke='%230C2558' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E") 4 3, pointer !important;
 }
 
-/* 8. Modo Alto Contraste AAA (Ratio > 14:1 sin conflictos en botones dorados) */
+/* 8. Modo Alto Contraste AAA (Ratio > 14:1) */
 html.a11y-high-contrast body,
 html.a11y-high-contrast .section,
 html.a11y-high-contrast .section-alt,
-html.a11y-high-contrast .header,
-html.a11y-high-contrast .header-top-bar,
+html.a11y-high-contrast .site-header,
+html.a11y-high-contrast .uned-top-bar,
 html.a11y-high-contrast .hero,
 html.a11y-high-contrast .hero-a11y,
-html.a11y-high-contrast .footer,
-html.a11y-high-contrast .footer-logos {
+html.a11y-high-contrast .footer {
     background: #0b0f19 !important;
     color: #ffffff !important;
     border-color: #FFD700 !important;
 }
 
-html.a11y-high-contrast .card,
+html.a11y-high-contrast .content-card,
 html.a11y-high-contrast .pilar-card,
 html.a11y-high-contrast .quienes-box,
 html.a11y-high-contrast .encuentro-card,
 html.a11y-high-contrast .clausula-alert,
 html.a11y-high-contrast .team-card,
-html.a11y-high-contrast .team-card-header,
 html.a11y-high-contrast .principio-card,
 html.a11y-high-contrast .umbrales-tool,
 html.a11y-high-contrast .umbrales-result-box,
 html.a11y-high-contrast .umbral-check-label,
+html.a11y-high-contrast .umbral-action-box,
 html.a11y-high-contrast .step-card,
 html.a11y-high-contrast .nodo-panel,
 html.a11y-high-contrast .nodo-item,
 html.a11y-high-contrast .visor-dual-wrapper,
 html.a11y-high-contrast .visor-toolbar,
 html.a11y-high-contrast .visor-doc-item,
+html.a11y-high-contrast .visor-mobile-note,
 html.a11y-high-contrast .informes-resumen-card,
 html.a11y-high-contrast .campana-showcase,
+html.a11y-high-contrast .campana-highlight,
 html.a11y-high-contrast .diag-card,
 html.a11y-high-contrast .info-card,
 html.a11y-high-contrast .slack-hub-card,
 html.a11y-high-contrast .slack-channel-pill,
+html.a11y-high-contrast .slack-cta-box,
 html.a11y-high-contrast .contact-official-card,
 html.a11y-high-contrast .email-highlight-box,
 html.a11y-high-contrast details.faq-item,
 html.a11y-high-contrast .apa-citation-card,
 html.a11y-high-contrast .apa-code-box,
-html.a11y-high-contrast .hero-network-card,
+html.a11y-high-contrast .hero-summary-card,
 html.a11y-high-contrast .hero-kpi-box,
 html.a11y-high-contrast .hero-slack-mini,
 html.a11y-high-contrast .nav-dropdown-menu,
 html.a11y-high-contrast .a11y-panel,
 html.a11y-high-contrast .a11y-shortcuts-details,
-html.a11y-high-contrast table,
-html.a11y-high-contrast th,
-html.a11y-high-contrast td {
+html.a11y-high-contrast .table-responsive,
+html.a11y-high-contrast .data-table,
+html.a11y-high-contrast .data-table th,
+html.a11y-high-contrast .data-table td {
     background: #111827 !important;
     color: #ffffff !important;
     border-color: #FFD700 !important;
@@ -434,7 +431,8 @@ html.a11y-high-contrast .a11y-close-btn,
 html.a11y-high-contrast .filter-pill,
 html.a11y-high-contrast .visor-cat-btn,
 html.a11y-high-contrast .visor-search,
-html.a11y-high-contrast .btn-doc-action,
+html.a11y-high-contrast .btn-secondary,
+html.a11y-high-contrast .btn-hero-outline,
 html.a11y-high-contrast .mobile-menu-toggle {
     background: #0b0f19 !important;
     color: #ffffff !important;
@@ -445,18 +443,17 @@ html.a11y-high-contrast .a11y-btn.active,
 html.a11y-high-contrast .a11y-btn[aria-pressed="true"],
 html.a11y-high-contrast .filter-pill.active,
 html.a11y-high-contrast .visor-cat-btn.active,
-html.a11y-high-contrast .btn-doc-action.primary,
-html.a11y-high-contrast .btn-pill-gold,
+html.a11y-high-contrast .btn-primary,
+html.a11y-high-contrast .btn-hero-primary,
 html.a11y-high-contrast .nav-dropdown-toggle,
 html.a11y-high-contrast .hero-slack-mini a,
-html.a11y-high-contrast .top-bar-badge,
-html.a11y-high-contrast .factual-badge,
-html.a11y-high-contrast .rol-badge,
-html.a11y-high-contrast .pilar-num,
+html.a11y-high-contrast .tag-badge,
 html.a11y-high-contrast .step-number,
+html.a11y-high-contrast .principio-icon,
 html.a11y-high-contrast .section-badge,
 html.a11y-high-contrast .umbral-level-badge,
-html.a11y-high-contrast .a11y-active-count {
+html.a11y-high-contrast .a11y-active-count,
+html.a11y-high-contrast .status-pill {
     background: #FFD700 !important;
     color: #000000 !important;
     border-color: #FFD700 !important;
@@ -467,19 +464,23 @@ html.a11y-high-contrast h2,
 html.a11y-high-contrast h3,
 html.a11y-high-contrast h4,
 html.a11y-high-contrast summary,
+html.a11y-high-contrast .site-brand-title,
 html.a11y-high-contrast .a11y-panel-title,
 html.a11y-high-contrast .a11y-reset-btn,
 html.a11y-high-contrast .a11y-statement-link {
     color: #FFD700 !important;
 }
 
-html.a11y-high-contrast a:not(.btn-pill-gold):not(.btn-doc-action):not(.hero-slack-mini a) {
+html.a11y-high-contrast a:not(.btn-primary):not(.btn-hero-primary):not(.hero-slack-mini a):not(.btn-secondary):not(.btn-hero-outline) {
     color: #FFD700 !important;
 }
 
 html.a11y-high-contrast p,
 html.a11y-high-contrast li,
-html.a11y-high-contrast span:not(.top-bar-badge):not(.factual-badge):not(.rol-badge):not(.pilar-num):not(.section-badge):not(.umbral-level-badge):not(.a11y-active-count),
+html.a11y-high-contrast .site-brand-subtitle,
+html.a11y-high-contrast .team-unit,
+html.a11y-high-contrast .factual-meta,
+html.a11y-high-contrast .email-label,
 html.a11y-high-contrast code,
 html.a11y-high-contrast kbd {
     color: #ffffff !important;
@@ -492,22 +493,22 @@ html.a11y-high-contrast .pilar-msv-tag {
     border: 1px solid #FFD700 !important;
 }
 
-html.a11y-high-contrast .logo-link {
+html.a11y-high-contrast .rediia-logo-frame {
     background: #ffffff !important;
-    padding: 0.3rem 0.7rem !important;
-    border-radius: 10px !important;
+    border-color: #FFD700 !important;
 }
 
 @media (max-width: 640px) {
     .a11y-widget-toggle {
         bottom: 14px;
         right: 14px;
-        height: 48px;
+        height: 46px;
         padding: 0 0.9rem 0 0.75rem;
-        font-size: 0.84rem;
+        font-size: 0.86rem;
     }
+
     .a11y-panel {
-        bottom: 72px;
+        bottom: 68px;
         right: 12px;
         left: 12px;
         width: auto;

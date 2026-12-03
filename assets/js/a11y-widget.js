@@ -195,7 +195,7 @@
 
         // Atajos de teclado rápidos
         var shortcutsDetails = createEl('details', { className: 'a11y-shortcuts-details' });
-        shortcutsDetails.appendChild(createEl('summary', null, '⌨️ Atajos de teclado rápidos'));
+        shortcutsDetails.appendChild(createEl('summary', null, 'Atajos de teclado rápidos'));
         var scList = createEl('ul', { className: 'a11y-shortcuts-list' });
         [
             ['Alt + A', 'Abrir o cerrar este panel'],

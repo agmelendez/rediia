@@ -12,16 +12,17 @@
 - **Canal Colaborativo Interno**: Espacio oficial de trabajo en **Slack RedIIA UNED** (solicitud de acceso vía `rediia@uned.ac.cr`) y ecosistema Microsoft 365 institucional
 - **Ubicación**: Sede Central UNED, Mercedes de Montes de Oca, San José, Costa Rica
 - **Licencia de Contenidos**: Creative Commons BY-NC-SA 4.0 Internacional (Ley N.° 6683 Costa Rica)
+- **Marco Normativo Web Institucional**: Ley N.° 10554 (Acceso a la Información Pública), Ley N.° 7600 (WCAG 2.1 Nivel AA), Ley N.° 8968 (Protección de Datos Personales), Ley N.° 8292 (Control Interno), Acuerdo CONRE 498-2014, PUNED REC 03, PUNED VP 01 y Reglamento de Uso de Recursos Informáticos
 
 ---
 
 ## 1. Los 5 Fines y Funciones Institucionales de RedIIA (Política de IA UNED)
 
-1. **Función 1 · Coordinación y coherencia institucional (`#0D3996`)**: Alinear esfuerzos sobre uso, adopción y desarrollo de IA entre Rectoría, Vicerrectorías, Escuelas y dependencias bajo un marco ético común, favoreciendo sinergias e interoperabilidad sin duplicar funciones.
-2. **Función 2 · Integración tecnológica segura y ética (`#D97706`)**: Desarrollar protocolos de privacidad (Ley 8968), seguridad de datos, propiedad intelectual (Ley 6683), Matriz de Umbrales de Riesgo (5 niveles) y operación del **Sandbox Institucional de IA**.
-3. **Función 3 · Creación de capacidades y transferencia de conocimiento (`#6B21A8`)**: Impulsar la alfabetización crítica en IA para personal docente, administrativo y estudiantado; sistematizar buenas prácticas, guías pedagógicas y la campaña institucional **«IA con criterio»**.
-4. **Función 4 · Investigación e innovación interdisciplinaria (`#057A55`)**: Conectar escuelas, cátedras, centros de investigación y el Instituto de Investigación más Desarrollo (II+D), promoviendo proyectos aplicados, diagnóstico institucional y cooperación internacional.
-5. **Función 5 · Impacto social y vinculación con el entorno (`#0284C7`)**: Articular la acción de la UNED con sedes universitarias regionales, comunidades territoriales, sector público (ENIA-MICITT), sector productivo y redes académicas nacionales e internacionales.
+1. **Función 1 · Coordinación y coherencia institucional**: Alinear esfuerzos sobre uso, adopción y desarrollo de IA entre Rectoría, Vicerrectorías, Escuelas y dependencias bajo un marco ético común, favoreciendo sinergias e interoperabilidad sin duplicar funciones.
+2. **Función 2 · Integración tecnológica segura y ética**: Desarrollar protocolos de privacidad (Ley 8968), seguridad de datos, propiedad intelectual (Ley 6683), Matriz de Umbrales de Riesgo (5 niveles) y operación del **Sandbox Institucional de IA**.
+3. **Función 3 · Creación de capacidades y transferencia de conocimiento**: Impulsar la alfabetización crítica en IA para personal docente, administrativo y estudiantado; sistematizar buenas prácticas, guías pedagógicas y la campaña institucional **«IA con criterio»**.
+4. **Función 4 · Investigación e innovación interdisciplinaria**: Conectar escuelas, cátedras, centros de investigación y el Instituto de Investigación más Desarrollo (II+D), promoviendo proyectos aplicados, diagnóstico institucional y cooperación internacional.
+5. **Función 5 · Impacto social y vinculación con el entorno**: Articular la acción de la UNED con sedes universitarias regionales, comunidades territoriales, sector público (ENIA-MICITT), sector productivo y redes académicas nacionales e internacionales.
 
 ---
 
@@ -95,5 +96,5 @@ Los análisis técnicos institucionales desaconsejan depender de detectores auto
 ## 7. Formato Oficial de Citación Académica (APA 7.ª Edición)
 
 ```text
-Red Institucional de Inteligencia Artificial [RedIIA]. (2026). Portal Oficial de Gobernanza, Normativa, Nodos Temáticos y Diagnóstico Institucional de Inteligencia Artificial. Rectoría y Programa Estrategia de Transformación Digital, Universidad Estatal a Distancia (UNED). San José, Costa Rica. https://www.uned.ac.cr/rediia
+Red Institucional de Inteligencia Artificial [RedIIA]. (2026). Sitio Oficial de Gobernanza, Normativa, Nodos Temáticos y Diagnóstico Institucional de Inteligencia Artificial. Rectoría y Programa Estrategia de Transformación Digital, Universidad Estatal a Distancia (UNED). San José, Costa Rica. https://www.uned.ac.cr/rediia
 ```

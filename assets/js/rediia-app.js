@@ -314,15 +314,15 @@
         var nivelesUmbral = {
             1: {
                 badge: 'NIVEL 1 · BAJO RIESGO (USO ORDINARIO)',
-                color: '#057A55',
-                bg: '#E6F2EB',
+                color: '#065F46',
+                bg: '#E6F4EE',
                 title: 'Uso Exploratorio o Individual Autónomo',
                 desc: 'Su caso corresponde a uso exploratorio, apoyo de redacción, lluvia de ideas o consulta sin datos personales ni impacto institucional directo. No requiere trámite ante RedIIA.',
                 action: 'Aplicar las Guías Generales de Docencia/Estudiantes (Mayo 2026), verificar posibles alucinaciones («IA con criterio») y declarar el uso cuando corresponda según APA 7.'
             },
             2: {
                 badge: 'NIVEL 2 · RIESGO MODERADO (PROCESO INTERNO)',
-                color: '#0369A1',
+                color: '#075985',
                 bg: '#E0F2FE',
                 title: 'Uso Regular en Dependencia o Asignatura sin Decisiones Críticas',
                 desc: 'Se incorpora una herramienta de IA en el flujo de trabajo de una oficina o curso sin tratar datos personales sensibles ni automatizar calificaciones.',
@@ -330,15 +330,15 @@
             },
             3: {
                 badge: 'NIVEL 3 · RIESGO ALTO (DATOS, PI O EVALUACIÓN)',
-                color: '#92400E',
-                bg: '#FEF8EA',
+                color: '#7C2D12',
+                bg: '#FEF3C7',
                 title: 'Activación de Orientación Técnica y Salvaguardas Específicas',
                 desc: 'La iniciativa involucra datos personales (Ley N.° 8968), obras o manuscritos inéditos (Ley N.° 6683 / EUNED) o incide en la evaluación del aprendizaje estudiantil.',
                 action: 'Solicitar acompañamiento técnico a RedIIA (rediia@uned.ac.cr) para aplicar cláusulas de anonimización, consentimiento informado, Semáforo Docente o Protocolo EUNED v2.0.'
             },
             4: {
                 badge: 'NIVEL 4 · ALCANCE INSTITUCIONAL (SANDBOX IA)',
-                color: '#6B21A8',
+                color: '#581C87',
                 bg: '#F3E8FF',
                 title: 'Ingreso Recomendado al Sandbox Institucional de IA',
                 desc: 'Requiere integración con sistemas informáticos de la UNED, licenciamiento transversal o despliegue piloto multi-unidad.',
@@ -346,7 +346,7 @@
             },
             5: {
                 badge: 'NIVEL 5 · RIESGO CRÍTICO (GOBERNANZA SUPERIOR)',
-                color: '#B91C1C',
+                color: '#991B1B',
                 bg: '#FEE2E2',
                 title: 'Elevación Técnica a Rectoría / CONRE con Dictamen Integral',
                 desc: 'Implica decisiones automatizadas con impacto directo sobre derechos fundamentales estudiantiles o laborales, seguridad informática crítica o continuidad del servicio público.',
@@ -384,10 +384,10 @@
         if (copyApaBtn && apaTextEl) {
             copyApaBtn.addEventListener('click', function () {
                 copyTextSafe(apaTextEl.textContent.trim(), function () {
-                    copyApaBtn.textContent = '✅ Cita APA Copiada';
+                    copyApaBtn.textContent = 'Cita APA copiada';
                     announceStatus('Cita académica APA 7 copiada al portapapeles');
                     window.setTimeout(function () {
-                        copyApaBtn.textContent = '📋 Copiar Cita APA 7';
+                        copyApaBtn.textContent = 'Copiar Cita APA 7';
                     }, 2600);
                 });
             });
@@ -397,10 +397,10 @@
         if (copyEmailBtn) {
             copyEmailBtn.addEventListener('click', function () {
                 copyTextSafe('rediia@uned.ac.cr', function () {
-                    copyEmailBtn.textContent = '✅ rediia@uned.ac.cr copiado';
+                    copyEmailBtn.textContent = 'Correo copiado';
                     announceStatus('Correo institucional rediia@uned.ac.cr copiado al portapapeles');
                     window.setTimeout(function () {
-                        copyEmailBtn.textContent = '📋 Copiar Correo';
+                        copyEmailBtn.textContent = 'Copiar Correo';
                     }, 2600);
                 });
             });
@@ -414,6 +414,12 @@
                 e.stopPropagation();
                 var isOpen = dropdown.classList.toggle('open');
                 dropdownBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            });
+            dropdown.querySelectorAll('a').forEach(function (itemLink) {
+                itemLink.addEventListener('click', function () {
+                    dropdown.classList.remove('open');
+                    dropdownBtn.setAttribute('aria-expanded', 'false');
+                });
             });
             document.addEventListener('click', function (e) {
                 if (!dropdown.contains(e.target)) {
@@ -443,8 +449,17 @@
                     if (headerNav.classList.contains('mobile-open')) {
                         headerNav.classList.remove('mobile-open');
                         mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                        mobileMenuBtn.setAttribute('aria-label', 'Abrir menú de navegación');
                     }
                 });
+            });
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && headerNav.classList.contains('mobile-open')) {
+                    headerNav.classList.remove('mobile-open');
+                    mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                    mobileMenuBtn.setAttribute('aria-label', 'Abrir menú de navegación');
+                    mobileMenuBtn.focus();
+                }
             });
         }
     }

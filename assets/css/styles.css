@@ -1,0 +1,2179 @@
+/* ==========================================================================
+   SISTEMA DE DISEÑO INSTITUCIONAL · REDIIA UNED COSTA RICA
+   Alineado a identidad visual UNED (www.uned.ac.cr), WCAG 2.1 Nivel AA/AAA,
+   Ley N.° 7600 y estándares web institucionales.
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* ===== PALETA INSTITUCIONAL UNED (VERIFICADA WCAG 2.1 AA / AAA) ===== */
+    --uned-blue: #163E8F;            /* Azul oficial extraído del logotipo UNED (9.91:1 sobre blanco) */
+    --uned-navy: #0C2558;            /* Azul marino institucional para encabezado superior y pie (14.78:1) */
+    --uned-blue-hover: #103070;      /* Estado hover/activo de alto contraste (12.51:1) */
+    --uned-blue-soft: #EDF2FA;       /* Fondo institucional suave (8.81:1 con --uned-blue) */
+    --uned-blue-border: #B8CBE8;     /* Borde sutil en bloques destacados */
+
+    /* Superficies y neutros */
+    --surface-white: #FFFFFF;
+    --surface-muted: #F5F7FA;
+    --surface-subtle: #EAEFF5;
+
+    /* Tipografía y bordes con contraste verificado (WCAG 1.4.3 y 1.4.11) */
+    --text-primary: #1E293B;         /* 14.63:1 sobre blanco */
+    --text-secondary: #334155;       /* 9.65:1 sobre #F5F7FA */
+    --text-muted: #475569;           /* 7.58:1 sobre blanco */
+    --border-subtle: #CBD5E1;        /* Separadores estructurales */
+    --border-control: #64748B;       /* 4.76:1 sobre blanco (cumple WCAG 1.4.11 >= 3:1) */
+
+    /* Estados semánticos sobrios (todos >= 6.5:1 AA/AAA) */
+    --status-green-text: #065F46;
+    --status-green-bg: #E6F4EE;
+    --status-blue-text: #075985;
+    --status-blue-bg: #E0F2FE;
+    --status-amber-text: #7C2D12;
+    --status-amber-bg: #FEF3C7;
+    --status-purple-text: #581C87;
+    --status-purple-bg: #F3E8FF;
+    --status-red-text: #991B1B;
+    --status-red-bg: #FEE2E2;
+
+    /* Foco accesible (WCAG 2.4.7 / 2.4.11) */
+    --focus-light: #163E8F;
+    --focus-dark: #F59E0B;
+
+    /* Alias de compatibilidad para el widget de accesibilidad */
+    --color-primary: var(--uned-blue);
+    --color-primary-dark: var(--uned-navy);
+    --color-primary-soft: var(--uned-blue-soft);
+    --color-accent: #D97706;
+    --color-neutral-border: var(--border-subtle);
+    --color-gray-50: var(--surface-muted);
+    --color-gray-100: var(--surface-subtle);
+    --color-gray-700: var(--text-secondary);
+    --color-gray-800: var(--text-primary);
+    --color-gray-900: #0F172A;
+
+    /* ===== TIPOGRAFÍA INSTITUCIONAL UNED (Titillium Web + Open Sans + Arial) ===== */
+    --font-heading: 'Titillium Web', 'Open Sans', Arial, Helvetica, sans-serif;
+    --font-body: 'Open Sans', Arial, Helvetica, sans-serif;
+    --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace;
+
+    /* Espaciado y radios */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --shadow-sm: 0 2px 8px rgba(12, 37, 88, 0.06);
+    --shadow-md: 0 8px 24px rgba(12, 37, 88, 0.09);
+    --container-max: 1200px;
+}
+
+html {
+    font-size: 100%;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--text-primary);
+    background-color: var(--surface-white);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--uned-navy);
+}
+
+p + p {
+    margin-top: 0.85rem;
+}
+
+a {
+    color: var(--uned-blue);
+    text-underline-offset: 3px;
+}
+
+a:hover {
+    color: var(--uned-blue-hover);
+}
+
+code {
+    font-family: var(--font-mono);
+    font-size: 0.88em;
+    background: var(--surface-subtle);
+    color: var(--uned-navy);
+    padding: 0.12rem 0.38rem;
+    border-radius: 4px;
+}
+
+kbd {
+    font-family: var(--font-mono);
+    font-size: 0.85em;
+    background: var(--surface-subtle);
+    color: var(--text-primary);
+    border: 1px solid var(--border-control);
+    border-radius: 4px;
+    padding: 0.12rem 0.45rem;
+}
+
+/* Skip Link accesible (WCAG 2.4.1) */
+.skip-link {
+    position: absolute;
+    top: -100px;
+    left: 1rem;
+    background: var(--uned-navy);
+    color: #ffffff;
+    padding: 0.75rem 1.25rem;
+    z-index: 10000;
+    text-decoration: none;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+    border: 2px solid #ffffff;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Indicador de foco visible de alto contraste (WCAG 2.4.7) */
+:focus-visible {
+    outline: 3px solid var(--focus-light);
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.uned-top-bar :focus-visible,
+.hero :focus-visible,
+.hero-a11y :focus-visible,
+.umbrales-tool :focus-visible,
+.slack-hub-card :focus-visible,
+.footer :focus-visible {
+    outline: 3px solid var(--focus-dark);
+    outline-offset: 2px;
+}
+
+.a11y-sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Utilidades de espaciado y alineación */
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+.mb-4 { margin-bottom: 2.5rem; }
+.text-center { text-align: center; }
+
+/* ==========================================================================
+   ENCABEZADO INSTITUCIONAL UNED (TOP INSTITUCIONAL + BARRA DE SITIO REDIIA)
+   ========================================================================== */
+.site-header {
+    background: var(--surface-white);
+    border-bottom: 1px solid var(--border-subtle);
+    box-shadow: var(--shadow-sm);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Franja 1: Top Institucional oficial UNED (www.uned.ac.cr) */
+.uned-top-bar {
+    background: var(--uned-navy);
+    color: #ffffff;
+    border-bottom: 3px solid var(--uned-blue);
+}
+
+.uned-top-bar-inner {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0.5rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+}
+
+.uned-top-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.2rem 0;
+}
+
+.uned-top-brand:hover {
+    color: #E8EEF9;
+    text-decoration: underline;
+}
+
+.uned-top-logo {
+    height: 34px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.uned-top-divider {
+    width: 1px;
+    height: 24px;
+    background: rgba(255, 255, 255, 0.35);
+    flex-shrink: 0;
+}
+
+.uned-top-identity {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.uned-top-name {
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.uned-top-domain {
+    font-size: 0.78rem;
+    color: #E8EEF9;
+}
+
+.uned-top-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.35rem 1rem;
+}
+
+.uned-top-nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 0.3rem 0.4rem;
+    border-radius: 4px;
+    transition: background-color 0.15s ease;
+}
+
+.uned-top-nav a:hover {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Franja 2: Cabecera del sitio RedIIA y navegación principal */
+.header-main {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 0.75rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+}
+
+.site-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.85rem;
+    text-decoration: none;
+    color: var(--uned-navy);
+    min-width: 0;
+}
+
+.site-brand:hover .site-brand-title {
+    color: var(--uned-blue);
+}
+
+.rediia-logo-frame {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.3rem 0.55rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.logo-rediia {
+    height: 46px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.site-brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.site-brand-title {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--uned-navy);
+    letter-spacing: -0.01em;
+}
+
+.site-brand-subtitle {
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+}
+
+/* Navegación principal */
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.header-nav > a {
+    color: var(--text-primary);
+    text-decoration: none;
+    padding: 0.55rem 0.75rem;
+    border-radius: var(--radius-sm);
+    font-family: var(--font-heading);
+    font-size: 0.94rem;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.header-nav > a:hover {
+    background: var(--uned-blue-soft);
+    color: var(--uned-blue);
+    text-decoration: underline;
+}
+
+/* Botones institucionales de alto contraste */
+.btn-primary,
+.nav-dropdown-toggle {
+    background: var(--uned-blue);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.94rem;
+    padding: 0.58rem 1.1rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--uned-blue);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    min-height: 42px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-primary:hover,
+.nav-dropdown-toggle:hover {
+    background: var(--uned-blue-hover);
+    border-color: var(--uned-blue-hover);
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background: var(--surface-white);
+    color: var(--uned-blue);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.92rem;
+    padding: 0.55rem 1.05rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid var(--uned-blue);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 42px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-secondary:hover {
+    background: var(--uned-blue-soft);
+    color: var(--uned-navy);
+}
+
+.btn-hero-primary {
+    background: #ffffff;
+    color: var(--uned-navy);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.98rem;
+    padding: 0.72rem 1.4rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-hero-primary:hover {
+    background: var(--uned-blue-soft);
+    color: var(--uned-navy);
+}
+
+.btn-hero-outline {
+    background: transparent;
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.98rem;
+    padding: 0.72rem 1.4rem;
+    border-radius: var(--radius-sm);
+    border: 2px solid #ffffff;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn-hero-outline:hover {
+    background: #ffffff;
+    color: var(--uned-navy);
+}
+
+.btn-full {
+    width: 100%;
+}
+
+/* Menú desplegable de recursos (patrón disclosure accesible WAI-ARIA) */
+.nav-dropdown {
+    position: relative;
+}
+
+.nav-dropdown-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    background: var(--surface-white);
+    min-width: 280px;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    border: 1px solid var(--border-control);
+    border-top: 4px solid var(--uned-blue);
+    padding: 0.45rem;
+    list-style: none;
+    display: none;
+    z-index: 1100;
+}
+
+.nav-dropdown.open .nav-dropdown-menu {
+    display: block;
+}
+
+.nav-dropdown-menu li + li {
+    margin-top: 0.15rem;
+}
+
+.nav-dropdown-menu a {
+    display: block;
+    padding: 0.62rem 0.85rem;
+    color: var(--text-primary);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.nav-dropdown-menu a:hover {
+    background: var(--uned-blue-soft);
+    color: var(--uned-blue);
+    text-decoration: underline;
+}
+
+.nav-dropdown-menu .menu-divider {
+    height: 1px;
+    background: var(--border-subtle);
+    margin: 0.4rem 0;
+}
+
+.mobile-menu-toggle {
+    display: none;
+    background: var(--surface-white);
+    color: var(--uned-navy);
+    border: 2px solid var(--uned-blue);
+    border-radius: var(--radius-sm);
+    padding: 0.5rem 0.9rem;
+    min-height: 44px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.95rem;
+    cursor: pointer;
+    align-items: center;
+    gap: 0.45rem;
+}
+
+.mobile-menu-toggle:hover {
+    background: var(--uned-blue-soft);
+}
+
+/* ==========================================================================
+   HERO INSTITUCIONAL
+   ========================================================================== */
+.hero {
+    background: linear-gradient(135deg, var(--uned-navy) 0%, var(--uned-blue) 100%);
+    color: #ffffff;
+    padding: 3.75rem 1.25rem 3.5rem;
+    border-bottom: 4px solid var(--uned-navy);
+}
+
+.hero-inner {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.86rem;
+    padding: 0.3rem 0.85rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 1rem;
+}
+
+.hero h1 {
+    color: #ffffff;
+    font-size: clamp(1.9rem, 3.4vw, 2.75rem);
+    margin-bottom: 1rem;
+    line-height: 1.18;
+}
+
+.hero-lead {
+    color: #EEF3FB;
+    font-size: 1.06rem;
+    max-width: 62ch;
+    margin-bottom: 1.75rem;
+}
+
+.hero-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    align-items: center;
+}
+
+/* Panel resumen lateral del Hero */
+.hero-summary-card {
+    background: rgba(12, 37, 88, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+}
+
+.hero-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.hero-card-title {
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.status-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-family: var(--font-heading);
+    font-size: 0.8125rem;
+    font-weight: 700;
+    background: #064E3B;
+    border: 1px solid #6EE7B7;
+    color: #D1FAE5;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+}
+
+.hero-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.hero-kpi-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-decoration: none;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    border-radius: var(--radius-md);
+    padding: 0.85rem;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.hero-kpi-box:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.hero-kpi-num {
+    font-family: var(--font-heading);
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.15;
+}
+
+.hero-kpi-label {
+    font-size: 0.82rem;
+    color: #E8EEF9;
+    margin-top: 0.25rem;
+}
+
+.hero-kpi-cue {
+    display: inline-block;
+    margin-top: 0.45rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: #FDE68A;
+    text-decoration: underline;
+}
+
+.hero-slack-mini {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: var(--radius-md);
+    padding: 0.85rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.hero-slack-mini span {
+    font-size: 0.86rem;
+    color: #ffffff;
+}
+
+.hero-slack-mini a {
+    background: #ffffff;
+    color: var(--uned-navy);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.hero-slack-mini a:hover {
+    background: var(--uned-blue-soft);
+}
+
+/* ==========================================================================
+   SECCIONES Y CONTENEDORES GENERALES
+   ========================================================================== */
+section[id],
+#directorio-rediia,
+#encuentro-sesiones,
+#verificador-umbrales,
+#diagnostico,
+#infografias,
+#citacion {
+    scroll-margin-top: 132px;
+}
+
+.section {
+    padding: 4rem 1.25rem;
+}
+
+.section-alt {
+    background-color: var(--surface-muted);
+    border-top: 1px solid var(--border-subtle);
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.container {
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.section-header {
+    text-align: center;
+    max-width: 780px;
+    margin: 0 auto 2.5rem;
+}
+
+.section-badge {
+    display: inline-block;
+    background: var(--uned-blue-soft);
+    color: var(--uned-blue);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.28rem 0.85rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid var(--uned-blue-border);
+    margin-bottom: 0.75rem;
+}
+
+.section-header h2 {
+    font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+    margin-bottom: 0.75rem;
+}
+
+.section-header p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+.subsection-title {
+    text-align: center;
+    font-size: 1.45rem;
+    margin-bottom: 0.65rem;
+}
+
+.subsection-lead {
+    text-align: center;
+    color: var(--text-secondary);
+    max-width: 760px;
+    margin: 0 auto 1.6rem;
+    font-size: 0.96rem;
+}
+
+.prose-list {
+    margin: 0.9rem 0 0.9rem 1.35rem;
+    color: var(--text-primary);
+    font-size: 0.96rem;
+}
+
+.prose-list li + li {
+    margin-top: 0.55rem;
+}
+
+/* Badges semánticos de alto contraste */
+.tag-badge {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.8125rem;
+    padding: 0.24rem 0.7rem;
+    border-radius: var(--radius-sm);
+    width: fit-content;
+}
+
+.tag-blue { background: var(--uned-blue-soft); color: var(--uned-blue); }
+.tag-green { background: var(--status-green-bg); color: var(--status-green-text); }
+.tag-amber { background: var(--status-amber-bg); color: var(--status-amber-text); }
+.tag-purple { background: var(--status-purple-bg); color: var(--status-purple-text); }
+.tag-sky { background: var(--status-blue-bg); color: var(--status-blue-text); }
+.tag-navy { background: var(--uned-navy); color: #ffffff; }
+
+/* ==========================================================================
+   SECCIÓN 1: LAS 5 FUNCIONES ESTRATÉGICAS
+   ========================================================================== */
+.pilares-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.25rem;
+}
+
+.pilar-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.35rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.pilar-card h3 {
+    font-size: 1.12rem;
+    margin: 0.75rem 0 0.55rem;
+}
+
+.pilar-card p {
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+}
+
+.pilar-msv-tag {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--radius-sm);
+    display: inline-block;
+    width: fit-content;
+}
+
+/* ==========================================================================
+   SECCIÓN 2: QUIÉNES SOMOS Y DIRECTORIO DE GOBERNANZA
+   ========================================================================== */
+.quienes-layout {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 2rem;
+    align-items: start;
+    margin-bottom: 3rem;
+}
+
+.quienes-box {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.85rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.quienes-box h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+.clausula-alert {
+    background: var(--uned-blue-soft);
+    border: 1px solid var(--uned-blue-border);
+    border-left: 4px solid var(--uned-navy);
+    border-radius: var(--radius-sm);
+    padding: 1.1rem 1.2rem;
+    margin-top: 1.25rem;
+    color: var(--text-primary);
+    font-size: 0.93rem;
+}
+
+.clausula-alert strong.alert-heading {
+    font-family: var(--font-heading);
+    color: var(--uned-navy);
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 1rem;
+}
+
+.encuentro-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+}
+
+.encuentro-card img {
+    width: 100%;
+    height: 255px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 3px solid var(--uned-blue);
+}
+
+.encuentro-card-body {
+    padding: 1.4rem 1.5rem;
+}
+
+.encuentro-card-body h3 {
+    font-size: 1.18rem;
+    margin: 0.6rem 0 0.45rem;
+}
+
+.encuentro-card-body p {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+}
+
+/* Filtros y directorio */
+.team-filter-bar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.55rem;
+    margin-bottom: 1.75rem;
+}
+
+.filter-pill {
+    background: var(--surface-white);
+    color: var(--text-primary);
+    border: 1.5px solid var(--border-control);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.88rem;
+    padding: 0.5rem 1rem;
+    min-height: 42px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.filter-pill:hover {
+    background: var(--uned-blue-soft);
+    border-color: var(--uned-blue);
+    color: var(--uned-blue);
+}
+
+.filter-pill.active,
+.filter-pill[aria-pressed="true"] {
+    background: var(--uned-blue);
+    color: #ffffff;
+    border-color: var(--uned-blue);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+    gap: 1rem;
+}
+
+.team-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.15rem 1.25rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.team-card.nucleo-gestor {
+    border-left-color: var(--uned-navy);
+    background: var(--surface-white);
+}
+
+.team-card.nodo-asesor {
+    border-left-color: var(--status-green-text);
+}
+
+.team-card-top {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+.team-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--uned-blue-soft);
+    color: var(--uned-navy);
+    border: 1.5px solid var(--uned-blue-border);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.team-card.nucleo-gestor .team-avatar {
+    background: var(--uned-navy);
+    color: #ffffff;
+    border-color: var(--uned-navy);
+}
+
+.team-card.nodo-asesor .team-avatar {
+    background: var(--status-green-bg);
+    color: var(--status-green-text);
+    border-color: #A7F3D0;
+}
+
+.team-card-top h4 {
+    font-size: 1.02rem;
+    color: var(--uned-navy);
+    margin-bottom: 0.15rem;
+}
+
+.team-unit {
+    font-size: 0.84rem;
+    color: var(--text-secondary);
+    display: block;
+    line-height: 1.35;
+}
+
+.team-card-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+    padding-top: 0.6rem;
+    border-top: 1px solid var(--surface-subtle);
+}
+
+.team-email {
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    color: var(--uned-blue);
+    text-decoration: underline;
+    word-break: break-word;
+}
+
+/* ==========================================================================
+   SECCIÓN 3: 9 PRINCIPIOS ÉTICOS Y VERIFICADOR DE UMBRALES
+   ========================================================================== */
+.principios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.1rem;
+    margin-bottom: 2.75rem;
+}
+
+.principio-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    display: flex;
+    gap: 0.95rem;
+    align-items: flex-start;
+    box-shadow: var(--shadow-sm);
+}
+
+.principio-card.destacado-p7 {
+    border: 2px solid var(--uned-blue);
+    background: var(--uned-blue-soft);
+}
+
+.principio-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--radius-sm);
+    background: var(--uned-blue);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.principio-card.destacado-p7 .principio-icon {
+    background: var(--uned-navy);
+}
+
+.principio-card h3 {
+    font-size: 1.02rem;
+    margin-bottom: 0.3rem;
+}
+
+.principio-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Verificador interactivo */
+.umbrales-tool {
+    background: var(--uned-navy);
+    color: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-md);
+}
+
+.umbrales-tool h3 {
+    color: #ffffff;
+    font-size: 1.48rem;
+    margin: 0.5rem 0;
+}
+
+.umbrales-intro {
+    color: #E8EEF9;
+    font-size: 0.96rem;
+    max-width: 75ch;
+}
+
+.umbrales-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.75rem;
+    margin-top: 1.5rem;
+    align-items: stretch;
+}
+
+.umbrales-questions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.umbral-check-label {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1.5px solid rgba(255, 255, 255, 0.38);
+    border-radius: var(--radius-md);
+    padding: 0.95rem 1.05rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.8rem;
+    cursor: pointer;
+    font-size: 0.93rem;
+    color: #ffffff;
+    transition: background-color 0.15s ease;
+}
+
+.umbral-check-label:hover {
+    background: rgba(255, 255, 255, 0.18);
+}
+
+.umbral-check-label input {
+    margin-top: 0.2rem;
+    width: 20px;
+    height: 20px;
+    accent-color: #ffffff;
+    flex-shrink: 0;
+}
+
+.umbrales-result-box {
+    background: var(--surface-white);
+    color: var(--text-primary);
+    border-radius: var(--radius-md);
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-top: 5px solid var(--status-green-text);
+}
+
+.umbral-level-badge {
+    display: inline-block;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.84rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 0.75rem;
+    background: var(--status-green-bg);
+    color: var(--status-green-text);
+}
+
+.umbrales-result-box h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.6rem;
+}
+
+.umbral-desc-text {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+}
+
+.umbral-action-box {
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.9rem 1rem;
+    font-size: 0.9rem;
+}
+
+.umbral-action-box p {
+    margin-top: 0.3rem;
+    color: var(--text-primary);
+}
+
+.action-row {
+    margin-top: 1.15rem;
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+/* ==========================================================================
+   SECCIÓN 4: GRUPOS DE TRABAJO (NODOS TEMÁTICOS Y SANDBOX)
+   ========================================================================== */
+.lifecycle-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.step-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-bottom: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.1rem;
+}
+
+.step-number {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: var(--uned-blue);
+    color: #ffffff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0.7rem;
+}
+
+.step-card h4 {
+    font-size: 1rem;
+    margin-bottom: 0.35rem;
+}
+
+.step-card p {
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+.nodos-sandbox-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.75rem;
+}
+
+.nodo-panel {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.75rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.nodo-panel h3 {
+    font-size: 1.32rem;
+    margin: 0.55rem 0 0.65rem;
+}
+
+.nodo-panel-intro {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+}
+
+.nodo-item {
+    padding: 1rem;
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: var(--radius-sm);
+    margin-top: 0.85rem;
+    background: var(--surface-muted);
+}
+
+.nodo-item h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.nodo-item p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.sandbox-phases {
+    padding-left: 1.25rem;
+    margin-top: 1rem;
+    font-size: 0.93rem;
+    color: var(--text-primary);
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.panel-footer-action {
+    margin-top: 1.35rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   SECCIÓN 5: VISOR DUAL DE DOCUMENTOS PDF + FICHA FACTUAL
+   ========================================================================== */
+.visor-dual-wrapper {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 1.5rem;
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.35rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.visor-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    border-right: 1px solid var(--border-subtle);
+    padding-right: 1.1rem;
+}
+
+.visor-search {
+    width: 100%;
+    padding: 0.65rem 0.9rem;
+    min-height: 44px;
+    border: 1.5px solid var(--border-control);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-body);
+    font-size: 0.94rem;
+    color: var(--text-primary);
+    background: var(--surface-white);
+}
+
+.visor-cat-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.visor-cat-btn {
+    font-size: 0.82rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    padding: 0.38rem 0.72rem;
+    min-height: 36px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border-control);
+    background: var(--surface-white);
+    color: var(--text-primary);
+    cursor: pointer;
+}
+
+.visor-cat-btn:hover {
+    background: var(--uned-blue-soft);
+    border-color: var(--uned-blue);
+    color: var(--uned-blue);
+}
+
+.visor-cat-btn.active,
+.visor-cat-btn[aria-pressed="true"] {
+    background: var(--uned-blue);
+    color: #ffffff;
+    border-color: var(--uned-blue);
+}
+
+.visor-doc-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    max-height: 520px;
+    overflow-y: auto;
+    padding-right: 0.2rem;
+}
+
+.visor-doc-item {
+    text-align: left;
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid transparent;
+    border-radius: var(--radius-sm);
+    padding: 0.78rem 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.visor-doc-item:hover {
+    background: var(--uned-blue-soft);
+}
+
+.visor-doc-item.active {
+    background: var(--uned-blue-soft);
+    border-color: var(--uned-blue-border);
+    border-left: 4px solid var(--uned-blue);
+}
+
+.visor-doc-item .doc-tag {
+    font-size: 0.78rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--uned-blue);
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 0.15rem;
+}
+
+.visor-doc-item .doc-title {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: var(--text-primary);
+    display: block;
+}
+
+.visor-empty-msg {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    padding: 0.75rem;
+}
+
+.visor-main {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+}
+
+.visor-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    background: var(--surface-muted);
+    padding: 0.9rem 1.1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+}
+
+.visor-toolbar h3 {
+    font-size: 1.08rem;
+    color: var(--uned-navy);
+}
+
+.visor-actions {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+}
+
+.visor-iframe-box {
+    width: 100%;
+    height: 440px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    border: 1px solid var(--border-control);
+    background: #1E293B;
+}
+
+.visor-iframe-box iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+.visor-mobile-note {
+    display: none;
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 0.65rem 0.9rem;
+}
+
+.informes-resumen-card {
+    background: var(--uned-blue-soft);
+    border: 1px solid var(--uned-blue-border);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.2rem 1.35rem;
+}
+
+.factual-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.6rem;
+}
+
+.factual-meta {
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    color: var(--text-secondary);
+}
+
+.informes-resumen-card p {
+    font-size: 0.94rem;
+    color: var(--text-primary);
+    margin-bottom: 0.65rem;
+}
+
+.informes-resumen-card ul {
+    padding-left: 1.25rem;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+}
+
+.informes-resumen-card li + li {
+    margin-top: 0.3rem;
+}
+
+/* ==========================================================================
+   SECCIÓN 6: CAMPAÑA, DIAGNÓSTICO E INFOGRAFÍAS
+   ========================================================================== */
+.campana-showcase {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 2rem;
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-left: 5px solid var(--uned-blue);
+    border-radius: var(--radius-lg);
+    padding: 1.85rem;
+    margin-bottom: 3rem;
+    box-shadow: var(--shadow-sm);
+    align-items: center;
+}
+
+.campana-showcase img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-subtle);
+    display: block;
+}
+
+.campana-showcase h3 {
+    font-size: 1.55rem;
+    margin: 0.6rem 0 0.75rem;
+}
+
+.campana-highlight {
+    background: var(--uned-blue-soft);
+    border-left: 4px solid var(--uned-blue);
+    padding: 1rem 1.15rem;
+    border-radius: var(--radius-sm);
+    margin: 1rem 0 1.25rem;
+    font-size: 0.93rem;
+}
+
+.diagnostico-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.25rem;
+    margin-bottom: 3rem;
+}
+
+.diag-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.9rem;
+}
+
+.diag-card h4 {
+    font-size: 1.05rem;
+    margin: 0.55rem 0 0.45rem;
+}
+
+.diag-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.infografias-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 1.35rem;
+}
+
+.info-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+}
+
+.info-card img {
+    width: 100%;
+    height: 195px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid var(--uned-blue);
+}
+
+.info-card-body {
+    padding: 1.2rem 1.25rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.85rem;
+}
+
+.info-card-body h4 {
+    font-size: 1.02rem;
+    margin-bottom: 0.35rem;
+}
+
+.info-card-body p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECCIÓN 7: SLACK Y CONTACTO OFICIAL
+   ========================================================================== */
+.slack-contact-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+.slack-hub-card {
+    background: var(--uned-navy);
+    color: #ffffff;
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-md);
+}
+
+.slack-hub-card h3 {
+    color: #ffffff;
+    font-size: 1.5rem;
+    margin: 0.55rem 0 0.7rem;
+}
+
+.slack-lead {
+    color: #E8EEF9;
+    font-size: 0.95rem;
+}
+
+.slack-channels-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+    margin: 1.25rem 0 1.5rem;
+}
+
+.slack-channel-pill {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: var(--radius-sm);
+    padding: 0.65rem 0.85rem;
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    color: #ffffff;
+}
+
+.slack-channel-pill span {
+    display: block;
+    font-family: var(--font-body);
+    font-size: 0.8125rem;
+    color: #E8EEF9;
+    margin-top: 0.2rem;
+}
+
+.slack-cta-box {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: var(--radius-md);
+    padding: 1.15rem;
+}
+
+.slack-cta-box p {
+    font-size: 0.92rem;
+    color: #ffffff;
+    margin-bottom: 0.9rem;
+}
+
+.slack-cta-box code {
+    background: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.contact-official-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact-official-card h3 {
+    font-size: 1.45rem;
+    margin: 0.55rem 0 0.65rem;
+}
+
+.contact-official-card h4 {
+    font-size: 1.02rem;
+    margin: 1.15rem 0 0.6rem;
+}
+
+.email-highlight-box {
+    background: var(--uned-blue-soft);
+    border: 1.5px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.15rem;
+    margin: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.email-label {
+    font-size: 0.8125rem;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    color: var(--uned-blue);
+    text-transform: uppercase;
+    display: block;
+}
+
+.email-highlight-box a {
+    font-family: var(--font-mono);
+    font-size: 1.08rem;
+    font-weight: 700;
+    color: var(--uned-navy);
+    text-decoration: underline;
+}
+
+.contact-meta-footer {
+    margin-top: 1.35rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.88rem;
+    color: var(--text-secondary);
+}
+
+/* ==========================================================================
+   SECCIÓN 8: PREGUNTAS FRECUENTES Y CITACIÓN APA 7
+   ========================================================================== */
+.faq-list {
+    max-width: 900px;
+    margin: 0 auto 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+details.faq-item {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1.1rem 1.35rem;
+    box-shadow: var(--shadow-sm);
+}
+
+details.faq-item[open] {
+    border-left: 4px solid var(--uned-blue);
+}
+
+details.faq-item summary {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.04rem;
+    color: var(--uned-navy);
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+details.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-toggle-icon {
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+details.faq-item[open] .faq-toggle-icon {
+    transform: rotate(45deg);
+}
+
+details.faq-item p {
+    margin-top: 0.8rem;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+.apa-citation-card {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--uned-blue-soft);
+    border: 1px solid var(--uned-blue-border);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.65rem;
+}
+
+.apa-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.apa-header h3 {
+    font-size: 1.2rem;
+    margin-top: 0.35rem;
+}
+
+.apa-code-box {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+    padding: 1rem 1.15rem;
+    font-family: var(--font-mono);
+    font-size: 0.88rem;
+    color: var(--text-primary);
+    margin-top: 0.9rem;
+    line-height: 1.55;
+}
+
+/* ==========================================================================
+   PÁGINA DE ACCESIBILIDAD (accesibilidad.html)
+   ========================================================================== */
+.hero-a11y {
+    background: linear-gradient(135deg, var(--uned-navy) 0%, var(--uned-blue) 100%);
+    color: #ffffff;
+    padding: 3.25rem 1.25rem;
+    text-align: center;
+    border-bottom: 4px solid var(--uned-navy);
+}
+
+.hero-a11y h1 {
+    color: #ffffff;
+    font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+    margin-bottom: 0.75rem;
+}
+
+.hero-a11y p {
+    max-width: 760px;
+    margin: 0 auto;
+    color: #EEF3FB;
+    font-size: 1.02rem;
+}
+
+.a11y-page-container {
+    max-width: 1020px;
+    margin: 2.5rem auto;
+    padding: 0 1.25rem;
+}
+
+.content-card {
+    background: var(--surface-white);
+    border-radius: var(--radius-md);
+    padding: 1.85rem;
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    box-shadow: var(--shadow-sm);
+    margin-bottom: 1.75rem;
+}
+
+.content-card h2 {
+    margin-bottom: 0.9rem;
+    font-size: 1.42rem;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 1rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-sm);
+}
+
+.data-table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+}
+
+.data-table th,
+.data-table td {
+    border-bottom: 1px solid var(--border-subtle);
+    padding: 0.8rem 1rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.data-table th {
+    background: var(--uned-blue-soft);
+    color: var(--uned-navy);
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+/* ==========================================================================
+   PIE DE PÁGINA INSTITUCIONAL UNED (SIN REPETICIÓN REDUNDANTE DE LOGOS)
+   ========================================================================== */
+.footer {
+    background: var(--uned-navy);
+    color: #ffffff;
+    border-top: 4px solid var(--uned-blue);
+    margin-top: 2rem;
+}
+
+.footer-grid {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 3rem 1.25rem 2rem;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+    gap: 2rem;
+}
+
+.footer-col h3 {
+    color: #ffffff;
+    font-size: 1.04rem;
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.22);
+}
+
+.footer-col p,
+.footer-col li {
+    font-size: 0.9rem;
+    color: #E8EEF9;
+    margin-bottom: 0.45rem;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col a {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.footer-col a:hover {
+    color: #FDE68A;
+}
+
+.footer-col code {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+.footer-legal-strip {
+    max-width: var(--container-max);
+    margin: 0 auto;
+    padding: 1.4rem 1.25rem 1.8rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.85rem;
+    color: #E8EEF9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.footer-legal-strip code {
+    background: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+.footer-cc-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: #ffffff;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.footer-cc-link:hover {
+    color: #FDE68A;
+}
+
+/* ==========================================================================
+   DISEÑO RESPONSIVE (ESCRITORIO, TABLETA Y MÓVIL)
+   ========================================================================== */
+@media (max-width: 1080px) {
+    .mobile-menu-toggle {
+        display: inline-flex;
+    }
+
+    .header-main {
+        flex-wrap: wrap;
+    }
+
+    .header-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding-top: 0.75rem;
+        border-top: 1px solid var(--border-subtle);
+        gap: 0.3rem;
+    }
+
+    .header-nav.mobile-open {
+        display: flex;
+    }
+
+    .header-nav > a {
+        padding: 0.7rem 0.85rem;
+        min-height: 44px;
+        display: flex;
+        align-items: center;
+    }
+
+    .nav-dropdown {
+        width: 100%;
+    }
+
+    .nav-dropdown-toggle {
+        width: 100%;
+        justify-content: space-between;
+        min-height: 44px;
+    }
+
+    .nav-dropdown-menu {
+        position: static;
+        box-shadow: none;
+        margin-top: 0.35rem;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .hero-inner,
+    .quienes-layout,
+    .umbrales-grid,
+    .nodos-sandbox-grid,
+    .visor-dual-wrapper,
+    .campana-showcase,
+    .slack-contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .visor-sidebar {
+        border-right: 0;
+        border-bottom: 1px solid var(--border-subtle);
+        padding-right: 0;
+        padding-bottom: 1rem;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 720px) {
+    .section {
+        padding: 3rem 1rem;
+    }
+
+    .hero {
+        padding: 2.75rem 1rem 2.5rem;
+    }
+
+    .uned-top-bar-inner {
+        padding: 0.5rem 1rem;
+    }
+
+    .uned-top-logo {
+        height: 28px;
+    }
+
+    .logo-rediia {
+        height: 38px;
+    }
+
+    .site-brand-title {
+        font-size: 1.15rem;
+    }
+
+    .site-brand-subtitle {
+        font-size: 0.78rem;
+    }
+
+    .hero-kpi-grid,
+    .slack-channels-list,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .visor-iframe-box {
+        height: 340px;
+    }
+
+    .visor-mobile-note {
+        display: block;
+    }
+
+    .umbrales-tool,
+    .slack-hub-card,
+    .contact-official-card,
+    .campana-showcase,
+    .quienes-box {
+        padding: 1.35rem;
+    }
+}

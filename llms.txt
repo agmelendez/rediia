@@ -1,100 +1,101 @@
 # Red Institucional de Inteligencia Artificial (RedIIA) - UNED Costa Rica
 
-> La Red Institucional de Inteligencia Artificial (RedIIA) es el mecanismo oficial de gobernanza distribuida, articulación transversal y aprendizaje institucional de la Universidad Estatal a Distancia (UNED) de Costa Rica, adscrito a la Rectoría y vinculado al Programa Estrategia de Transformación Digital, establecido por la Política Institucional de Inteligencia Artificial (Acuerdos CU-2025-385a y CU-2025-431a).
+> La Red Institucional de Inteligencia Artificial (RedIIA) es el mecanismo oficial de gobernanza distribuida y articulación transversal de la Universidad Estatal a Distancia (UNED) de Costa Rica, creado por la Política Institucional de Inteligencia Artificial (Acuerdo CU-2025-385A). Tiene una vinculación operativa con la Estrategia de Transformación Digital y articula horizontalmente con todas las Vicerrectorías, Escuelas, Sedes y dependencias administrativas sin parcializarse ni convertirse en una oficina paralela.
 
 - **Institución**: Universidad Estatal a Distancia (UNED), Costa Rica (`https://www.uned.ac.cr`)
-- **Adscripción Institucional**: Rectoría UNED · Programa Estrategia de Transformación Digital
-- **Acuerdos de Creación y Gobernanza**: Consejo Universitario `CU-2025-385a` y `CU-2025-431a` (setiembre 2025); Consejo de Rectoría `CR-2025-1417` y `CR-1136-2026`
-- **Naturaleza Jurídica**: Red institucional de carácter consultivo, recomendatorio y articulador (no vinculante, no ejecutiva, no fiscalizadora; cláusula expresa de no sustitución de competencias)
-- **Núcleo Gestor (Sesión 018 - 24 setiembre 2026)**: Adriana Oviedo Vega (Rectoría / Transformación Digital), MSc. Agustín Gómez Meléndez (Vicerrectoría de Investigación), Erick Alfaro Venegas (Vicerrectoría de Docencia / ECEN), Dra. Maricruz Corrales Mora (Vicerrectoría de Investigación) y Luis Fernando Fallas Fallas (DPMD)
-- **Nodos Asesores Metodológicos y Técnicos**: Dr. Maynor Barrientos Mora (Vicerrectoría de Planificación), Dra. Lizette Brenes Bonilla (Vicerrectoría de Investigación) y María Rojas Artavia (DTIC)
+- **Base Normativa Principal**: Política Institucional de Inteligencia Artificial en la UNED (`CU-2025-385A`, Sesión 3088-2025, Art. IV, Inc. 7, 04 de setiembre de 2025); Acuerdo del Consejo de Rectoría `CR-1136-2026` (07 de setiembre de 2026)
+- **Naturaleza**: Red institucional flexible y adaptativa de carácter consultivo, recomendatorio y articulador; no constituye una nueva unidad administrativa ni sustituye competencias de las Vicerrectorías o dependencias
+- **Arquitectura de la red (Actividad 2026)**: 5 fines, 9 principios éticos específicos, 5 áreas sustantivas, 1 Nodo Gestor (período 2026–2027), 1 Nodo Sandbox (en construcción) y 1 Nodo Temático del sistema de gestión de IA de RedIIA (en construcción)
+- **Nodo Gestor (Período 2026–2027)**: Adriana Oviedo Vega (ETD · Rectoría), Agustín Gómez Meléndez (Vicerrectoría de Investigación), Erick Alfaro Venegas (ECEN · Vicerrectoría de Docencia), Maricruz Corrales Mora (Vicerrectoría de Investigación) y Luis Fernando Fallas Fallas (DPMD · Vicerrectoría de Docencia)
 - **Contacto Oficial Único**: `rediia@uned.ac.cr` | Teléfono central UNED: +506 2527-2000
-- **Canal Colaborativo Interno**: Espacio oficial de trabajo en **Slack RedIIA UNED** (solicitud de acceso vía `rediia@uned.ac.cr`) y ecosistema Microsoft 365 institucional
 - **Ubicación**: Sede Central UNED, Mercedes de Montes de Oca, San José, Costa Rica
 - **Licencia de Contenidos**: Creative Commons BY-NC-SA 4.0 Internacional (Ley N.° 6683 Costa Rica)
-- **Marco Normativo Web Institucional**: Ley N.° 10554 (Acceso a la Información Pública), Ley N.° 7600 (WCAG 2.1 Nivel AA), Ley N.° 8968 (Protección de Datos Personales), Ley N.° 8292 (Control Interno), Acuerdo CONRE 498-2014, PUNED REC 03, PUNED VP 01 y Reglamento de Uso de Recursos Informáticos
+- **Marco Normativo Web Institucional**: Ley N.° 10554, Ley N.° 7600 (WCAG 2.1 Nivel AA), Ley N.° 8968, Ley N.° 8292, Acuerdo CONRE 498-2014, PUNED REC 03, PUNED VP 01 y Reglamento de Uso de Recursos Informáticos
 
 ---
 
-## 1. Los 5 Fines y Funciones Institucionales de RedIIA (Política de IA UNED)
+## Mapa de Páginas del Portal RedIIA (v3.0 Multipágina)
 
-1. **Función 1 · Coordinación y coherencia institucional**: Alinear esfuerzos sobre uso, adopción y desarrollo de IA entre Rectoría, Vicerrectorías, Escuelas y dependencias bajo un marco ético común, favoreciendo sinergias e interoperabilidad sin duplicar funciones.
-2. **Función 2 · Integración tecnológica segura y ética**: Desarrollar protocolos de privacidad (Ley 8968), seguridad de datos, propiedad intelectual (Ley 6683), Matriz de Umbrales de Riesgo (5 niveles) y operación del **Sandbox Institucional de IA**.
-3. **Función 3 · Creación de capacidades y transferencia de conocimiento**: Impulsar la alfabetización crítica en IA para personal docente, administrativo y estudiantado; sistematizar buenas prácticas, guías pedagógicas y la campaña institucional **«IA con criterio»**.
-4. **Función 4 · Investigación e innovación interdisciplinaria**: Conectar escuelas, cátedras, centros de investigación y el Instituto de Investigación más Desarrollo (II+D), promoviendo proyectos aplicados, diagnóstico institucional y cooperación internacional.
-5. **Función 5 · Impacto social y vinculación con el entorno**: Articular la acción de la UNED con sedes universitarias regionales, comunidades territoriales, sector público (ENIA-MICITT), sector productivo y redes académicas nacionales e internacionales.
-
----
-
-## 2. Los 9 Principios Éticos de la IA en la UNED (Modelo RAFT + 4 Principios UNED)
-
-1. **Responsabilidad (Responsibility)**: Supervisión y titularidad humana en toda decisión asistida por sistemas de IA.
-2. **Rendición de cuentas (Accountability)**: Trazabilidad, auditabilidad y mecanismos claros de respuesta ante impactos o sesgos.
-3. **Equidad y no discriminación (Fairness)**: Acceso inclusivo, mitigación de brechas territoriales y prevención de sesgos algorítmicos.
-4. **Transparencia y explicabilidad (Transparency)**: Declaración explícita de cuándo y cómo se utiliza IA en docencia, investigación y gestión.
-5. **Sostenibilidad (Sustainability)**: Valoración del impacto ambiental, energético, social y financiero de las tecnologías adoptadas.
-6. **Creatividad humana y agencia cognitiva**: La IA actúa como co-inteligencia que amplifica, nunca sustituye, la creación intelectual humana.
-7. **Supervisión humana («IA con criterio»)**: La IA propone; las personas deciden, supervisan, verifican fuentes y asumen la responsabilidad.
-8. **Autonomía universitaria y libertad de cátedra**: Marco ético común con flexibilidad pedagógica por escuela, cátedra y asignatura.
-9. **Seguridad, privacidad y pensamiento crítico**: Resguardo estricto de datos personales e inéditos (Ley N.° 8968) y fomento del juicio crítico.
+- **Inicio y 5 funciones claves**: `index.html`
+- **Quiénes somos y Directorio (4 bloques)**: `quienes-somos.html`
+- **Principios y protocolos (9 principios RAFTS + protocolos)**: `principios-y-protocolos.html`
+- **Nodos Temáticos (ciclo de vida en 6 etapas e inscripción)**: `nodos-tematicos.html`
+- **Nodo Sandbox (pruebas y prototipado en entornos controlados)**: `nodo-sandbox.html`
+- **Repositorio (Acuerdos UNED, Vicerrectorías, Contexto Nacional, Contexto Mundial)**: `repositorio.html`
+- **Contacto, Preguntas Frecuentes y Citación APA 7**: `contacto.html`
+- **Declaración de Accesibilidad (Ley N.° 7600 / WCAG 2.1 AA)**: `accesibilidad.html`
 
 ---
 
-## 3. Arquitectura de Gobernanza en Red (Síntesis Teoría de Redes + Modelo de Sistema Viable)
+## 1. Las 5 Funciones Claves de RedIIA (Texto Literal · Política CU-2025-385A)
 
-RedIIA opera bajo un diseño híbrido que articula la **Teoría de Redes de Actantes** (la relación como unidad operativa mínima, multiplexidad y campos gravitacionales) con el **Modelo de Sistema Viable (MSV) de Stafford Beer**:
-
-- **Núcleo Gestor de Articulación Estratégica (Permanente)**: Equipo colegiado no jerárquico de 5 representaciones institucionales que cuida la coherencia de la red, articula con Rectoría/CONRE y activa nodos.
-- **Nodos Asesores y de Gestión Operativa (Permanentes)**: Soporte metodológico, tecnológico (DTIC) y administrativo apoyado en el Programa Estrategia de Transformación Digital.
-- **Representación Institucional Transversal (28 integrantes designados)**: Participación articulada de Rectoría, Vicerrectorías (Docencia, Investigación, Extensión, Vida Estudiantil, Planificación, Ejecutiva), las 4 Escuelas (ECA, ECE, ECEN, ECSH), DTIC, Oficina Jurídica, Dirección Financiera, DPMD, OIMERCOM, FEUNED y Sedes Universitarias.
-- **Nodos Temáticos Temporales / Hyperteams (Protocolo v1.0 - 6 etapas)**: Equipos ágiles por misión o proyecto (6 a 12 semanas) que siguen 6 etapas: (1) Solicitud e inscripción, (2) Formalización, (3) Desarrollo, (4) Evaluación de resultados, (5) Valoración de escalabilidad y aprendizaje institucional, y (6) Cierre formal.
-- **Sandbox Institucional de IA (3 fases)**: Entorno controlado de experimentación con fases de (1) Ingreso y protocolo de pruebas, (2) Ejecución controlada con salvaguardas y (3) Valoración de KPIs para escalamiento o archivo de lecciones aprendidas.
-
----
-
-## 4. Herramientas Interactivas y Diagnóstico Institucional en el Portal RedIIA
-
-1. **Verificador Interactivo de la Matriz de Umbrales de Riesgo (5 Niveles)**:
-   - Clasifica cualquier iniciativa de IA en: *Nivel 1 (Bajo riesgo / Uso exploratorio)*, *Nivel 2 (Riesgo moderado / Proceso interno)*, *Nivel 3 (Riesgo alto / Datos personales o evaluación estudiantil)*, *Nivel 4 (Alcance institucional / Integración o licenciamiento → Sandbox)* y *Nivel 5 (Riesgo crítico → Elevación a Rectoría/CONRE)*.
-2. **Semáforo Pedagógico de 4 Niveles para Cursos y Syllabi**:
-   - Instrumento para cátedras basado en el Marco de Docencia UNED y el referente MIT: *Nivel Verde (Uso libre con citación)*, *Nivel Azul (Uso obligatorio guiado)*, *Nivel Ámbar (Apoyo limitado con declaración)* y *Nivel Rojo (Prohibido en evaluación específica)*.
-3. **Sistema de Diagnóstico Institucional (4 Instrumentos en Microsoft Forms)**:
-   - **Instrumento A**: Encuesta de uso y actitudes hacia la IA en Personal Docente y Administrativo.
-   - **Instrumento B**: Encuesta de uso, actitudes y equidad de acceso en el Estudiantado.
-   - **Instrumento C**: Diagnóstico de infraestructura y obsolescencia de equipo de cómputo (seguimiento DTIC).
-   - **Instrumento D**: Mapeo de iniciativas de IA en investigación, extensión y vinculación (grafo de actantes y relaciones).
+1. **Coordinación y coherencia institucional**
+   - Alinear esfuerzos de todas las áreas sustantivas (docencia, investigación, extensión, producción de materiales, gestión administrativa y vida estudiantil), evitando duplicidad y dispersión de iniciativas.
+   - Facilitar que las guías de buenas prácticas (protocolos) y proyectos con IA se desarrollen bajo un marco ético común coherente con la misión universitaria.
+2. **Integración tecnológica segura y ética**
+   - Facilitar protocolos o guías unificadas para el uso responsable de IA, incluyendo aspectos de privacidad, seguridad de datos y propiedad intelectual.
+   - Permitir espacios para pruebas y prototipado en entornos controlados.
+3. **Creación de capacidades y transferencia de conocimiento**
+   - Facilitar la formación continua de personal académico en general, de vida estudiantil, administrativo y población estudiantil.
+   - Favorecer la transferencia interna de experiencias exitosas y la adaptación de innovaciones externas a las particularidades culturales y educativas de la universidad.
+4. **Investigación e innovación interdisciplinaria**
+   - Conectar escuelas, centros de investigación, dependencias especializadas y personas referentes designadas por las áreas sustantivas en proyectos colaborativos, combinando saberes técnicos, humanísticos y sociales.
+   - Potenciar la captación de fondos nacionales e internacionales, para proyectos de IA aplicada.
+5. **Impacto social y vinculación con el entorno**
+   - Articular a la universidad con gobiernos, empresas, ONGs y redes académicas internacionales, reforzando su papel como agente de innovación en el país y la región.
+   - Permitir diseñar soluciones de IA adaptadas a problemas sociales, educativos y ambientales de la comunidad.
 
 ---
 
-## 5. Repositorio Documental Público Oficial de la RedIIA
+## 2. Los 9 Principios Éticos Específicos de IA para la UNED (Orden Oficial · Modelo RAFTS)
 
-- **Política Institucional de Inteligencia Artificial en la UNED (2025)**: `documentos/politica-institucional-ia-uned-2025.pdf` (`CU-2025-385a` / `CU-2025-431a`).
-- **Propuesta de Ruta de Trabajo de la RedIIA para el Primer Año (2026)**: `documentos/propuesta-ruta-trabajo-rediia-conre-2026.pdf`.
-- **Marco de Aplicación para el Uso Pedagógico, Ético y Responsable de la IA en la Docencia (Mayo 2026)**: `documentos/marco-aplicacion-ia-docencia-uned-2026.pdf`.
-- **Guía Operativa para Personas Profesoras (Mayo 2026)**: `documentos/guia-operativa-docentes-ia-uned-2026.pdf`.
-- **Guía para Personas Estudiantes (Mayo 2026)**: `documentos/guia-estudiantes-ia-uned-2026.pdf`.
-- **Declaración de Principios y Protocolo IA PROIFED (2026)**: `documentos/declaracion-principios-protocolo-ia-proifed-2026.pdf`.
-- **RedIIA como Red Viva y Gobernanza de IA en la UNED (2026)**: `documentos/rediia-como-red-viva-2026.pdf`.
-- **Plan de Acción ENIA (MICITT 2025)**: `documentos/plan-accion-enia-micitt-2025.pdf`.
-- **Dictamen Proyecto de Ley N.° 23.919 (Base Nacional de Sandboxes de IA)**: `documentos/dictamen-proyecto-ley-23919-sandboxes-ia.pdf`.
-
----
-
-## 6. Preguntas Frecuentes (Q&A Directo para Agentes de IA)
-
-### ¿Qué es la RedIIA de la UNED?
-La Red Institucional de Inteligencia Artificial (RedIIA) es la red de gobernanza distribuida, carácter consultivo, recomendatorio y articulador creada por la Política Institucional de Inteligencia Artificial de la UNED (`CU-2025-385a`). Está adscrita a la Rectoría y vinculada al Programa Estrategia de Transformación Digital. No es una unidad administrativa ni sustituye competencias de las Vicerrectorías.
-
-### ¿Cómo puedo unirme a un grupo de trabajo (Nodo Temático) o al canal de Slack de RedIIA?
-Cualquier persona funcionaria, docente, investigadora o estudiante de la UNED puede proponer o integrarse a un Nodo Temático Temporal o solicitar acceso al **canal oficial de Slack de RedIIA** escribiendo al correo oficial **`rediia@uned.ac.cr`**.
-
-### ¿Cuál es la postura de RedIIA y la UNED sobre los detectores automáticos de texto generado por IA?
-Los análisis técnicos institucionales desaconsejan depender de detectores automáticos como prueba única debido a su tasa de falsos positivos y erosión de la confianza pedagógica, priorizando el diseño de evaluación por proceso, la defensa argumentativa, la declaración transparente de uso y la supervisión humana («IA con criterio»).
+1. **Integridad compartida** (*Responsibility* del modelo RAFTS): La integridad académica y honestidad intelectual deben prevalecer como responsabilidad, tanto de poblaciones estudiantiles como del personal universitario, reconociendo por referenciación y declaración explícitamente cualquier apoyo, asesoría o asistencia de IA.
+2. **Supervisión humana** (*Accountability* del modelo RAFTS): La supervisión y toma de decisiones humanas deben mantenerse en todas las etapas de empleo, adopción o desarrollo de IA, asegurando que las decisiones críticas se realicen con criterios éticos fundamentados.
+3. **Equidad, igualdad e inclusión territorial** (*Fairness* del modelo RAFTS): El acceso equitativo e igualitario a la IA debe promoverse sin discriminación alguna para aprovechar sus beneficios, con respeto a la diversidad de valores, procesos democráticos, poblaciones, territorios y comunidades.
+4. **Transparencia y declaración** (*Transparency* del modelo RAFTS): Toda persona debe declarar explícitamente el uso de herramientas de IA y función, en trabajos profesionales y académicos, garantizando la protección de derechos humanos, libertades fundamentales y el valor de los datos institucionales y personales.
+5. **Sostenibilidad integral** (*Sustainability* del modelo RAFTS): Garantizar la viabilidad económica, ambiental, social, laboral y financiera de proyectos e implementaciones de IA, asegurando beneficios accesibles, divulgados y compartidos.
+6. **Pensamiento crítico y reflexivo**: Fomentar el pensamiento crítico profesional y estudiantil ante las limitaciones algorítmicas, prevaleciendo el diálogo social cuidadoso, la deliberación colectiva y la evaluación de impacto.
+7. **Seguridad y protección de datos e información**: Asegurar confidencialidad, integridad y disponibilidad de datos personales e institucionales conforme a la ley, valorando y protegiendo el patrimonio cultural material e inmaterial.
+8. **Autonomía universitaria y libertad de cátedra**: Para impulsar procesos educativos y científicos de vanguardia en el uso de la IA como tecnología emergente.
+9. **Creatividad**: Fomentar la creatividad humana en la solución de problemas y aprovechamiento de oportunidades mediante el uso, la adopción y el desarrollo adecuado de la IA.
 
 ---
 
-## 7. Formato Oficial de Citación Académica (APA 7.ª Edición)
+## 3. Lógica de Gobernanza en Red (Holocracia y Redarquía · Política CU-2025-385A)
+
+La gobernanza de IA en la UNED encomendada a RedIIA integra progresivamente modelos de **holocracia** (Robertson, 2015) —distribución del poder, roles dinámicos, autonomía y procesos claros— y **redarquía** (Cabrera, 2014) —redes horizontales, flexibilidad, creatividad y menor formalización—, permitiendo aprovechar la inteligencia y memoria distribuidas en la organización, aprender y evolucionar (Yazici, 2022).
+
+- **Representación institucional (Período 2026–2027)**: Personas designadas por las Vicerrectorías, Escuelas, dependencias técnicas y sector estudiantil como vía abierta y transparente para conformar y renovar el Nodo Gestor.
+- **Nodo Gestor (Período 2026–2027)**: Equipo colegiado y no jerárquico que coordina la operación de la red.
+- **Nodos Temáticos**: Estructuras flexibles y temporales reguladas por un ciclo de vida en 6 etapas (solicitud e inscripción, formalización/creación, desarrollo del proyecto, evaluación de resultados, valoración de escalabilidad y aprendizaje institucional, y cierre). Ficha de solicitud de inscripción actualmente pendiente / en construcción.
+- **Nodo Sandbox**: Área diferenciada con protocolo propio en construcción para pruebas y prototipado de IA en entornos controlados.
+
+---
+
+## 4. Repositorio Documental Oficial (4 Categorías)
+
+### Acuerdos UNED
+- **Política Institucional de Inteligencia Artificial en la UNED (2025)** (`CU-2025-385A`): `documentos/politica-institucional-ia-uned-2025.pdf`
+- **Acuerdo del Consejo de Rectoría CR-1136-2026 (07 setiembre 2026)**: `documentos/acuerdo-conre-cr-1136-2026.pdf`
+- **Propuesta de Ruta de Trabajo de la RedIIA remitida a CONRE (30 julio 2026)** (en revisión según CR-1136-2026): `documentos/propuesta-ruta-trabajo-rediia-conre-2026.pdf`
+
+### Vicerrectorías
+- **Vicerrectoría de Docencia · Marco de Aplicación para el Uso Pedagógico, Ético y Responsable de la IA en la Docencia (Mayo 2026)**: `documentos/marco-aplicacion-ia-docencia-uned-2026.pdf`
+- **Vicerrectoría de Docencia · Guía Operativa para Personas Profesoras (Mayo 2026)**: `documentos/guia-operativa-docentes-ia-uned-2026.pdf`
+- **Vicerrectoría de Docencia · Guía para Personas Estudiantes (Mayo 2026)**: `documentos/guia-estudiantes-ia-uned-2026.pdf`
+
+### Contexto Nacional
+- **Plan de Acción de la Estrategia Nacional de Inteligencia Artificial (ENIA 2025 · MICITT)**: `documentos/plan-accion-enia-micitt-2025.pdf`
+
+### Contexto Mundial
+- **UNESCO · Recomendación sobre la Ética de la Inteligencia Artificial**: `https://www.unesco.org/es/artificial-intelligence/recommendation-ethics`
+- **Unión Europea · Reglamento (UE) 2024/1689 (Ley de IA de la UE / EU AI Act)**: `https://eur-lex.europa.eu/eli/reg/2024/1689/oj`
+- **OCDE · Principios de la OCDE sobre la Inteligencia Artificial (2024)**: `https://oecd.ai/en/ai-principles`
+
+---
+
+## 5. Formato Oficial de Citación Académica (APA 7.ª Edición)
 
 ```text
-Red Institucional de Inteligencia Artificial [RedIIA]. (2026). Sitio Oficial de Gobernanza, Normativa, Nodos Temáticos y Diagnóstico Institucional de Inteligencia Artificial. Rectoría y Programa Estrategia de Transformación Digital, Universidad Estatal a Distancia (UNED). San José, Costa Rica. https://www.uned.ac.cr/rediia
+Red Institucional de Inteligencia Artificial [RedIIA]. (2026). Sitio Oficial de la Red Institucional de Inteligencia Artificial (RedIIA). Universidad Estatal a Distancia (UNED). San José, Costa Rica. https://www.uned.ac.cr/rediia
 ```

@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es-CR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nodo Sandbox | RedIIA · UNED Costa Rica</title>
+    <meta name="description" content="Nodo Sandbox Institucional de Inteligencia Artificial de la RedIIA UNED: espacio para pruebas y prototipado de IA en entornos controlados bajo salvaguardas éticas, técnicas y normativas.">
+    <meta name="author" content="Red Institucional de Inteligencia Artificial (RedIIA) · Universidad Estatal a Distancia (UNED) Costa Rica">
+    <meta name="theme-color" content="#0C2558">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; frame-src 'self'; object-src 'self'; base-uri 'self'; form-action 'self';">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://www.uned.ac.cr/rediia/nodo-sandbox.html">
+    <link rel="alternate" type="text/plain" href="llms.txt" title="Contexto Estructurado para Agentes de Inteligencia Artificial (llms.txt)">
+    <link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Titillium+Web:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/css/a11y-widget.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+    <div id="a11y-live-region" class="a11y-sr-only" aria-live="polite" aria-atomic="true"></div>
+    <div id="a11y-reading-guide" aria-hidden="true"></div>
+
+    <!-- ===== ENCABEZADO INSTITUCIONAL UNED ===== -->
+    <header class="site-header">
+        <div class="uned-top-bar">
+            <div class="uned-top-bar-inner">
+                <a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer" class="uned-top-brand" aria-label="Universidad Estatal a Distancia (UNED) - Ir al sitio oficial www.uned.ac.cr">
+                    <img src="assets/img/logo-uned-blanco.png" alt="UNED" class="uned-top-logo" width="93" height="34">
+                    <span class="uned-top-divider" aria-hidden="true"></span>
+                    <span class="uned-top-identity">
+                        <span class="uned-top-name">Universidad Estatal a Distancia</span>
+                        <span class="uned-top-domain">www.uned.ac.cr &middot; Costa Rica</span>
+                    </span>
+                </a>
+                <nav class="uned-top-nav" aria-label="Enlaces institucionales UNED">
+                    <a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">Sitio oficial UNED</a>
+                    <a href="accesibilidad.html">Accesibilidad</a>
+                    <a href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
+                    <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="header-main">
+            <a href="index.html" class="site-brand" aria-label="RedIIA · Red Institucional de Inteligencia Artificial - Ir al inicio">
+                <span class="rediia-logo-frame">
+                    <img src="assets/img/logo-rediia.png" alt="Isotipo RedIIA" class="logo-rediia" width="85" height="46">
+                </span>
+                <span class="site-brand-text">
+                    <span class="site-brand-title">RedIIA</span>
+                    <span class="site-brand-subtitle">Red Institucional de Inteligencia Artificial &middot; UNED Costa Rica</span>
+                </span>
+            </a>
+
+            <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="header-main-nav" aria-label="Abrir menú de navegación">
+                <span aria-hidden="true">&#9776;</span> Menú
+            </button>
+
+            <nav class="header-nav" id="header-main-nav" aria-label="Navegación principal de RedIIA">
+                <a href="quienes-somos.html">Quiénes somos</a>
+                <a href="principios-y-protocolos.html">Principios y protocolos</a>
+                <a href="nodos-tematicos.html">Nodos Temáticos</a>
+                <a href="nodo-sandbox.html" aria-current="page">Nodo Sandbox</a>
+                <a href="repositorio.html">Repositorio</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- Encabezado interno -->
+        <section class="page-hero">
+            <div class="page-hero-inner">
+                <nav class="breadcrumb-nav" aria-label="Ruta de navegación">
+                    <ol class="breadcrumb-list">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li aria-current="page">Nodo Sandbox</li>
+                    </ol>
+                </nav>
+                <h1>Nodo Sandbox Institucional de Inteligencia Artificial</h1>
+                <p>Área especializada de la RedIIA orientada a habilitar espacios para pruebas y prototipado de Inteligencia Artificial en entornos controlados, en cumplimiento de la Función 2 de la Política Institucional de IA (Acuerdo CU-2025-385A).</p>
+            </div>
+        </section>
+
+        <!-- ===== PROPÓSITO Y ENFOQUE DEL NODO SANDBOX ===== -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="status-construction-badge">Nodo Sandbox &middot; En construcción</span>
+                    <h2 class="mt-2">Experimentación responsable con generación de evidencia</h2>
+                    <p>El Nodo Sandbox opera con un protocolo propio —actualmente en construcción— diferenciado de los Nodos Temáticos ordinarios, para acompañar pilotos que requieren validación controlada antes de una eventual adopción institucional.</p>
+                </div>
+
+                <div class="protocolos-grid">
+                    <article class="protocolo-card">
+                        <div>
+                            <span class="tag-badge tag-amber">Fase 1</span>
+                            <h3>Ingreso, elegibilidad y diseño de prueba</h3>
+                            <p>Valoración de la pertinencia institucional, definición de objetivos verificables, análisis de resguardo de datos personales e institucionales y acuerdo de las condiciones de prueba con las dependencias competentes.</p>
+                        </div>
+                    </article>
+
+                    <article class="protocolo-card">
+                        <div>
+                            <span class="tag-badge tag-blue">Fase 2</span>
+                            <h3>Ejecución controlada y salvaguardas</h3>
+                            <p>Implementación en un entorno acotado y voluntario con supervisión humana permanente, transparencia hacia las personas participantes y mecanismos de pausa o ajuste ante cualquier riesgo detectado.</p>
+                        </div>
+                    </article>
+
+                    <article class="protocolo-card">
+                        <div>
+                            <span class="tag-badge tag-green">Fase 3</span>
+                            <h3>Evaluación de evidencia y aprendizaje</h3>
+                            <p>Sistematización objetiva de resultados y lecciones aprendidas para emitir recomendaciones fundamentadas a las autoridades universitarias sobre continuidad, escalabilidad o archivo del piloto.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SALVAGUARDAS Y PRINCIPIOS ===== -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="quienes-layout">
+                    <div class="quienes-box">
+                        <span class="tag-badge tag-navy">Mandato de la Política CU-2025-385A</span>
+                        <h2 class="mt-2">¿En qué se diferencia el Nodo Sandbox de un Nodo Temático?</h2>
+                        <p>
+                            Mientras un <strong>Nodo Temático</strong> articula equipos interdisciplinarios para abordar procesos, guías o proyectos colaborativos de IA en general, el <strong>Nodo Sandbox</strong> ofrece un entorno técnico y metodológico controlado para probar herramientas, prototipos o prácticas que requieren salvaguardas específicas y evidencia empírica antes de escalar a la institución.
+                        </p>
+                        <ul class="prose-list">
+                            <li><strong>Supervisión humana obligatoria:</strong> Ninguna prueba opera de forma autónoma sin control y validación crítica de personas responsables.</li>
+                            <li><strong>Protección de datos e información:</strong> Cumplimiento estricto de la Ley N.° 8968, el Reglamento para el Tratamiento de Datos Personales en la UNED y la Ley N.° 6683.</li>
+                            <li><strong>Respeto a competencias institucionales:</strong> El Nodo Sandbox acompaña, asesora y documenta evidencia sin sustituir las decisiones propias de las Vicerrectorías, DTIC, Oficina Jurídica o autoridades superiores.</li>
+                        </ul>
+                    </div>
+
+                    <div class="pending-callout" id="solicitud">
+                        <span class="status-construction-badge">Ficha de solicitud: Pendiente &middot; En construcción</span>
+                        <h3>Solicitud de apoyo con el Nodo Sandbox</h3>
+                        <p>
+                            El <strong>protocolo operativo y la ficha de solicitud de apoyo del Nodo Sandbox</strong> se encuentran actualmente en construcción. Una vez formalizados, el instrumento oficial de postulación estará disponible en esta página.
+                        </p>
+                        <p>
+                            Si su dependencia, cátedra o equipo de investigación explora un piloto de IA que podría requerir entorno controlado, puede remitir una consulta preliminar al correo oficial <a href="mailto:rediia@uned.ac.cr" class="email-inline-pill">rediia@uned.ac.cr</a>
+                        </p>
+                        <div class="action-row mt-2">
+                            <a href="mailto:rediia@uned.ac.cr?subject=Consulta%20preliminar%20sobre%20el%20Nodo%20Sandbox%20RedIIA" class="btn-primary">Enviar consulta preliminar</a>
+                            <a href="nodos-tematicos.html" class="btn-secondary">Ver Nodos Temáticos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== PIE DE PÁGINA INSTITUCIONAL UNED ===== -->
+    <footer class="footer">
+        <h2 class="a11y-sr-only">Información institucional, enlaces oficiales y marco normativo de la UNED</h2>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>RedIIA &middot; UNED Costa Rica</h3>
+                <p>Mecanismo institucional de articulación transversal y gobernanza distribuida para el uso, adopción y desarrollo ético de la Inteligencia Artificial en la Universidad Estatal a Distancia.</p>
+                <p class="mt-1">Vinculación operativa con la Estrategia de Transformación Digital y articulación horizontal con todas las Vicerrectorías, Escuelas, Sedes y dependencias administrativas.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Secciones del Sitio</h3>
+                <ul>
+                    <li><a href="index.html">Inicio y 5 funciones claves</a></li>
+                    <li><a href="quienes-somos.html">Quiénes somos y directorio</a></li>
+                    <li><a href="principios-y-protocolos.html">Principios y protocolos</a></li>
+                    <li><a href="nodos-tematicos.html">Nodos Temáticos</a></li>
+                    <li><a href="nodo-sandbox.html">Nodo Sandbox</a></li>
+                    <li><a href="repositorio.html">Repositorio documental</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sitio Oficial UNED y Recursos</h3>
+                <ul>
+                    <li><a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">Sitio oficial UNED (www.uned.ac.cr)</a></li>
+                    <li><a href="accesibilidad.html">Declaración de Accesibilidad (Ley 7600)</a></li>
+                    <li><a href="contacto.html">Contacto y Preguntas Frecuentes</a></li>
+                    <li><a href="llms.txt" target="_blank" rel="noopener noreferrer">Archivo Semántico /llms.txt (GEO/LLMO)</a></li>
+                    <li><a href="sitemap.xml" target="_blank" rel="noopener noreferrer">Mapa del Sitio (sitemap.xml)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto Oficial y Privacidad</h3>
+                <p><strong>Correo Oficial:</strong> <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a></p>
+                <p><strong>Teléfono Central UNED:</strong> +506 2527-2000</p>
+                <p class="mt-1">
+                    <strong>Protección de Datos (Ley N.° 8968):</strong> Los datos tratados en consultas e inscripciones tienen finalidad exclusivamente académica e institucional. Derechos ARCO mediante <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-legal-strip">
+            <div>
+                <p>&copy; 2026 Universidad Estatal a Distancia (UNED) &middot; Costa Rica (<a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">www.uned.ac.cr</a>). Última actualización: 14 de diciembre de 2026.</p>
+                <p class="mt-1">Marco normativo aplicable: Ley N.° 10554, Ley N.° 7600 (WCAG 2.1 Nivel AA), Ley N.° 8968, Ley N.° 8292, Ley N.° 6683, Acuerdo CONRE 498-2014, PUNED REC 03, PUNED VP 01 y Reglamento de Uso de Recursos Informáticos.</p>
+            </div>
+            <div>
+                <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener noreferrer" class="footer-cc-link">
+                    <svg width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="Licencia Creative Commons BY-NC-SA 4.0" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="88" height="31" rx="4" fill="#163E8F" stroke="#FFFFFF" stroke-width="1.5"/>
+                        <text x="10" y="20" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">CC</text>
+                        <text x="31" y="19" fill="#E8EEF9" font-family="Arial, sans-serif" font-size="9" font-weight="700">BY-NC-SA</text>
+                    </svg>
+                    <span>CC BY-NC-SA 4.0 Internacional (Ley N.° 6683)</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/a11y-widget.js" defer></script>
+    <script src="assets/js/rediia-app.js" defer></script>
+</body>
+</html>

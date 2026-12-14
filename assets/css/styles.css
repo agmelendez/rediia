@@ -2177,3 +2177,480 @@ details.faq-item p {
         padding: 1.35rem;
     }
 }
+
+/* ==========================================================================
+   ESTILOS V3.0 · ARQUITECTURA MULTIPÁGINA, DIRECTORIO 4 BLOQUES Y REPOSITORIO
+   ========================================================================== */
+[hidden] {
+    display: none !important;
+}
+
+/* Estado activo del menú principal multipágina */
+.header-nav > a[aria-current="page"] {
+    background: var(--uned-blue);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.header-nav > a[aria-current="page"]:hover {
+    background: var(--uned-blue-hover);
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Eyebrow clicable en Hero (Acuerdo CU-2025-385A) */
+a.hero-eyebrow {
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+a.hero-eyebrow:hover {
+    background: rgba(255, 255, 255, 0.24);
+    border-color: #ffffff;
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Lista literal de objetivos dentro de las tarjetas de las 5 funciones */
+.pilar-list {
+    margin: 0.75rem 0 0 1.15rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.pilar-list li {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+    line-height: 1.58;
+}
+
+/* Lista detallada de nodos dentro del KPI de Arquitectura de la red */
+.hero-nodes-list {
+    list-style: none;
+    margin-top: 0.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.22rem;
+    font-size: 0.84rem;
+    color: #EEF3FB;
+}
+
+.hero-nodes-list strong {
+    color: #ffffff;
+}
+
+/* Encabezado interno compacto para subpáginas + migas de pan */
+.page-hero {
+    background: linear-gradient(135deg, var(--uned-navy) 0%, var(--uned-blue) 100%);
+    color: #ffffff;
+    padding: 2.5rem 1.25rem 2.35rem;
+    border-bottom: 4px solid var(--uned-navy);
+}
+
+.page-hero-inner {
+    max-width: var(--container-max);
+    margin: 0 auto;
+}
+
+.page-hero h1 {
+    color: #ffffff;
+    font-size: clamp(1.75rem, 3.1vw, 2.35rem);
+    margin: 0.45rem 0 0.65rem;
+    line-height: 1.2;
+}
+
+.page-hero p {
+    color: #EEF3FB;
+    font-size: 1.02rem;
+    max-width: 72ch;
+}
+
+.page-hero :focus-visible {
+    outline: 3px solid var(--focus-dark);
+    outline-offset: 2px;
+}
+
+.breadcrumb-nav {
+    margin-bottom: 0.75rem;
+}
+
+.breadcrumb-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.86rem;
+    color: #E8EEF9;
+}
+
+.breadcrumb-list a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.breadcrumb-list a:hover {
+    color: #FDE68A;
+}
+
+/* Accesos rápidos a subpáginas desde Inicio */
+.quick-links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+}
+
+.quick-link-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.45rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.quick-link-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+    border-color: var(--uned-blue);
+    color: var(--text-primary);
+}
+
+.quick-link-card h3 {
+    font-size: 1.15rem;
+    margin: 0.45rem 0 0.45rem;
+}
+
+.quick-link-card p {
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+}
+
+.quick-link-cta {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--uned-blue);
+    text-decoration: underline;
+}
+
+/* Cita textual de la Política Institucional (holocracia y redarquía) */
+.policy-quote-box {
+    background: var(--uned-blue-soft);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: 0 var(--radius-md) var(--radius-md) 0;
+    padding: 1.25rem 1.4rem;
+    margin: 1rem 0 1.25rem;
+    color: var(--text-primary);
+}
+
+.policy-quote-box p {
+    font-size: 0.97rem;
+    line-height: 1.68;
+    color: var(--text-primary);
+}
+
+.policy-quote-source {
+    display: block;
+    margin-top: 0.75rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--uned-navy);
+}
+
+/* Bloques estructurados del Directorio (4 bloques sin filtros de conteo) */
+.directory-block {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    box-shadow: var(--shadow-sm);
+    margin-top: 1.75rem;
+}
+
+.directory-block-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+    padding-bottom: 1rem;
+    margin-bottom: 1.25rem;
+    border-bottom: 2px solid var(--surface-subtle);
+}
+
+.directory-block-header h3 {
+    font-size: 1.32rem;
+    margin-bottom: 0.25rem;
+}
+
+.directory-block-header p {
+    font-size: 0.93rem;
+    color: var(--text-secondary);
+    max-width: 72ch;
+}
+
+.period-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--uned-blue-soft);
+    color: var(--uned-navy);
+    border: 1px solid var(--uned-blue-border);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.85rem;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+.status-construction-badge {
+    display: inline-flex;
+    align-items: center;
+    background: var(--status-amber-bg);
+    color: var(--status-amber-text);
+    border: 1px solid #F59E0B;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 0.82rem;
+    padding: 0.25rem 0.7rem;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+/* Tarjeta compacta de representación institucional sin correo */
+.rep-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.95rem;
+}
+
+.rep-card {
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    border-left: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.1rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+}
+
+.rep-card h4 {
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.rep-unit {
+    display: block;
+    font-size: 0.86rem;
+    color: var(--text-secondary);
+    line-height: 1.42;
+}
+
+.rep-vicerrectoria {
+    display: inline-block;
+    margin-top: 0.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--uned-navy);
+    background: var(--uned-blue-soft);
+    padding: 0.14rem 0.5rem;
+    border-radius: 4px;
+}
+
+/* Tarjetas de estado de nodos (Nodos Temáticos y Nodo Sandbox) */
+.node-status-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+}
+
+.node-status-card {
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 0.85rem;
+}
+
+.node-status-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.node-status-card h4 {
+    font-size: 1.1rem;
+    margin-top: 0.4rem;
+}
+
+.node-meta-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.89rem;
+    color: var(--text-secondary);
+    margin-top: 0.5rem;
+}
+
+/* Bloque de protocolos en principios-y-protocolos.html */
+.protocolos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+}
+
+.protocolo-card {
+    background: var(--surface-white);
+    border: 1px solid var(--border-subtle);
+    border-top: 4px solid var(--uned-navy);
+    border-radius: var(--radius-md);
+    padding: 1.45rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.protocolo-card h3 {
+    font-size: 1.14rem;
+    margin: 0.5rem 0 0.5rem;
+}
+
+.protocolo-card p {
+    font-size: 0.92rem;
+    color: var(--text-secondary);
+}
+
+/* Bloque de ficha pendiente (inscripción de Nodos Temáticos / Sandbox) */
+.pending-callout {
+    background: var(--surface-white);
+    border: 1.5px solid var(--uned-blue-border);
+    border-left: 5px solid #D97706;
+    border-radius: var(--radius-md);
+    padding: 1.5rem 1.65rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.pending-callout h3 {
+    font-size: 1.24rem;
+    margin: 0.45rem 0 0.55rem;
+}
+
+.pending-callout p {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+}
+
+/* Panel para documentos de referencia internacional (externos) en Repositorio */
+.visor-external-box {
+    background: var(--uned-blue-soft);
+    border: 1px solid var(--uned-blue-border);
+    border-left: 5px solid var(--uned-blue);
+    border-radius: var(--radius-md);
+    padding: 2rem 1.75rem;
+    margin-bottom: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+}
+
+.visor-external-box[hidden] {
+    display: none;
+}
+
+.visor-iframe-box[hidden] {
+    display: none;
+}
+
+.visor-external-box h4 {
+    font-size: 1.28rem;
+    color: var(--uned-navy);
+}
+
+.visor-external-box p {
+    font-size: 0.94rem;
+    color: var(--text-secondary);
+}
+
+.repo-scope-note {
+    background: var(--surface-muted);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-md);
+    padding: 1rem 1.25rem;
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Layout de Contacto sin Slack */
+.contact-layout-v3 {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 1.75rem;
+    align-items: start;
+}
+
+.email-inline-pill {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-weight: 700;
+    font-size: 0.92em;
+    background: var(--uned-blue-soft);
+    color: var(--uned-navy);
+    border: 1px solid var(--uned-blue-border);
+    padding: 0.12rem 0.5rem;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.email-inline-pill:hover {
+    background: var(--uned-blue);
+    color: #ffffff;
+}
+
+@media (max-width: 1080px) {
+    .quick-links-grid,
+    .rep-grid,
+    .protocolos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-layout-v3,
+    .node-status-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 720px) {
+    .quick-links-grid,
+    .rep-grid,
+    .protocolos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .directory-block,
+    .pending-callout,
+    .visor-external-box {
+        padding: 1.25rem;
+    }
+}

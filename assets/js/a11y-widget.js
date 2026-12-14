@@ -465,16 +465,27 @@
                         mainEl.scrollIntoView({ behavior: a11yState['reduce-motion'] ? 'auto' : 'smooth' });
                         mainEl.focus();
                     }
-                } else if (k === '1' && document.getElementById('quienes-somos')) {
-                    window.location.hash = '#quienes-somos';
-                } else if (k === '2' && document.getElementById('normativa')) {
-                    window.location.hash = '#normativa';
-                } else if (k === '3' && document.getElementById('grupos-trabajo')) {
-                    window.location.hash = '#grupos-trabajo';
-                } else if (k === '4' && document.getElementById('documentos')) {
-                    window.location.hash = '#documentos';
-                } else if (k === '5' && document.getElementById('contacto-slack')) {
-                    window.location.hash = '#contacto-slack';
+                } else if (k === '0') {
+                    e.preventDefault();
+                    window.location.href = 'index.html';
+                } else if (k === '1') {
+                    e.preventDefault();
+                    window.location.href = 'quienes-somos.html';
+                } else if (k === '2') {
+                    e.preventDefault();
+                    window.location.href = 'principios-y-protocolos.html';
+                } else if (k === '3') {
+                    e.preventDefault();
+                    window.location.href = 'nodos-tematicos.html';
+                } else if (k === '4') {
+                    e.preventDefault();
+                    window.location.href = 'nodo-sandbox.html';
+                } else if (k === '5') {
+                    e.preventDefault();
+                    window.location.href = 'repositorio.html';
+                } else if (k === '6') {
+                    e.preventDefault();
+                    window.location.href = 'contacto.html';
                 }
             }
         });

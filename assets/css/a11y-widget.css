@@ -373,6 +373,7 @@ html.a11y-high-contrast .section-alt,
 html.a11y-high-contrast .site-header,
 html.a11y-high-contrast .uned-top-bar,
 html.a11y-high-contrast .hero,
+html.a11y-high-contrast .page-hero,
 html.a11y-high-contrast .hero-a11y,
 html.a11y-high-contrast .footer {
     background: #0b0f19 !important;
@@ -382,6 +383,15 @@ html.a11y-high-contrast .footer {
 
 html.a11y-high-contrast .content-card,
 html.a11y-high-contrast .pilar-card,
+html.a11y-high-contrast .quick-link-card,
+html.a11y-high-contrast .policy-quote-box,
+html.a11y-high-contrast .directory-block,
+html.a11y-high-contrast .rep-card,
+html.a11y-high-contrast .node-status-card,
+html.a11y-high-contrast .protocolo-card,
+html.a11y-high-contrast .pending-callout,
+html.a11y-high-contrast .visor-external-box,
+html.a11y-high-contrast .repo-scope-note,
 html.a11y-high-contrast .quienes-box,
 html.a11y-high-contrast .encuentro-card,
 html.a11y-high-contrast .clausula-alert,
@@ -453,7 +463,11 @@ html.a11y-high-contrast .principio-icon,
 html.a11y-high-contrast .section-badge,
 html.a11y-high-contrast .umbral-level-badge,
 html.a11y-high-contrast .a11y-active-count,
-html.a11y-high-contrast .status-pill {
+html.a11y-high-contrast .status-pill,
+html.a11y-high-contrast .period-badge,
+html.a11y-high-contrast .status-construction-badge,
+html.a11y-high-contrast .rep-vicerrectoria,
+html.a11y-high-contrast .header-nav > a[aria-current="page"] {
     background: #FFD700 !important;
     color: #000000 !important;
     border-color: #FFD700 !important;

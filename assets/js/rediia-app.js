@@ -1,6 +1,6 @@
 /* ==========================================================================
-   LÓGICA INTERACTIVA DEL PORTAL INSTITUCIONAL REDIIA · UNED COSTA RICA
-   Sin uso de innerHTML (prevención XSS / CSP estricta script-src 'self')
+   LÓGICA INTERACTIVA DEL PORTAL INSTITUCIONAL REDIIA · UNED COSTA RICA (v3.0)
+   Arquitectura multipágina · Sin uso de innerHTML (CSP estricta script-src 'self')
    Rutas públicas ASCII limpias y catálogo documental auditado
    ========================================================================== */
 (function () {
@@ -42,145 +42,188 @@
         }
     }
 
-    // 1. BASE DE DATOS FACTUAL DE DOCUMENTOS PÚBLICOS OFICIALES (GEO / LLMO + VISOR DUAL)
+    // 1. BASE DE DATOS FACTUAL DEL REPOSITORIO OFICIAL REDIIA (4 CATEGORÍAS)
+    // Categorías: acuerdos | vicerrectorias | nacional | mundial
     var documentosRedIIA = [
+        // --- ACUERDOS UNED (CU, CONRE, CETIC relacionados con RedIIA) ---
         {
             id: 'doc-politica-2025',
-            cat: 'normativa',
-            tag: 'Norma Rectora UNED · CU-2025-385a',
+            cat: 'acuerdos',
+            type: 'pdf',
+            tag: 'Acuerdo CU-2025-385A · Consejo Universitario',
             title: 'Política Institucional de Inteligencia Artificial en la UNED (2025)',
             url: 'documentos/politica-institucional-ia-uned-2025.pdf',
-            meta: 'Setiembre 2025 · Consejo Universitario UNED (Sesión 3088-2025, Art. IV, Inc. 7)',
-            summary: 'Instrumento normativo vinculante superior que establece el marco ético, los 9 principios rectores (RAFT + 4 principios UNED) y el modelo de gobernanza distribuida de la IA en la UNED, creando oficialmente la RedIIA y asignándole sus 5 funciones estratégicas.',
+            meta: '04 de setiembre de 2025 · Consejo Universitario UNED (Sesión 3088-2025, Art. IV, Inc. 7 · CU-2025-385A)',
+            summary: 'Instrumento normativo institucional superior que establece los principios orientadores, los 9 principios éticos específicos de IA para la UNED (modelo RAFTS y principios institucionales), los objetivos generales y la gobernanza distribuida mediante la creación de la RedIIA y sus 5 funciones claves.',
             bullets: [
-                'Establece los 9 principios éticos: Responsabilidad, Rendición de cuentas, Equidad, Transparencia, Sostenibilidad, Creatividad humana, Supervisión humana, Autonomía universitaria y Seguridad de datos/Pensamiento crítico.',
-                'Define las 5 funciones oficiales de RedIIA: Coordinación institucional, integración tecnológica segura (Sandbox), creación de capacidades, investigación interdisciplinaria e impacto social.',
-                'Precisa que el Consejo Universitario orienta, Rectoría define dirección estratégica, las Vicerrectorías implementan y RedIIA articula transversalmente.'
+                'Define los 9 principios éticos específicos de IA en su orden oficial: Integridad compartida, Supervisión humana, Equidad/igualdad/inclusión territorial, Transparencia y declaración, Sostenibilidad integral, Pensamiento crítico y reflexivo, Seguridad y protección de datos e información, Autonomía universitaria y libertad de cátedra, y Creatividad.',
+                'Crea la Red Institucional de Inteligencia Artificial (RedIIA) como red flexible y adaptativa bajo modelos de holocracia y redarquía, con 5 fines y funciones específicas.',
+                'Abarca las 5 áreas sustantivas de la UNED: docencia a distancia (incluida producción de materiales), investigación, extensión universitaria y vinculación territorial, vida estudiantil y gestión administrativa.'
+            ]
+        },
+        {
+            id: 'doc-acuerdo-cr-1136-2026',
+            cat: 'acuerdos',
+            type: 'pdf',
+            tag: 'Acuerdo CONRE · CR-1136-2026',
+            title: 'Acuerdo del Consejo de Rectoría CR-1136-2026 sobre la propuesta de ruta de trabajo de RedIIA',
+            url: 'documentos/acuerdo-conre-cr-1136-2026.pdf',
+            meta: '07 de setiembre de 2026 (comunicado 11 setiembre 2026) · Consejo de Rectoría UNED (Sesión 2461-2026, Art. I, Inc. 18)',
+            summary: 'Acuerdo firme del Consejo de Rectoría que da por recibida la propuesta de ruta de trabajo de la RedIIA, la remite a las vicerrectorías y dependencias para observaciones y reconoce la naturaleza colaborativa y articuladora de las redes institucionales.',
+            bullets: [
+                'Da por recibida la nota remitida el 30 de julio / 3 de agosto de 2026 (REF.CONRE.1108-2026) con la propuesta de ruta de trabajo de la RedIIA.',
+                'Solicita a las vicerrectorías y dependencias formular observaciones y encomienda a RedIIA sistematizarlas para remitir una versión revisada al CONRE.',
+                'Reconoce expresamente que las redes institucionales funcionan como espacios de construcción colaborativa, diálogo, articulación y generación de acuerdos dentro de las competencias de cada instancia.'
             ]
         },
         {
             id: 'doc-propuesta-conre-2026',
-            cat: 'gobernanza',
-            tag: 'Ruta de Trabajo 1.er Año · CONRE',
-            title: 'Propuesta de Ruta de Trabajo de la RedIIA enviada a CONRE (30 julio 2026)',
+            cat: 'acuerdos',
+            type: 'pdf',
+            tag: 'Ruta de Trabajo remitida a CONRE · REF.CONRE.1108-2026',
+            title: 'Propuesta de Ruta de Trabajo de la RedIIA remitida al Consejo de Rectoría (30 julio 2026)',
             url: 'documentos/propuesta-ruta-trabajo-rediia-conre-2026.pdf',
-            meta: '30 de julio de 2026 · Red Institucional de Inteligencia Artificial (RedIIA) · UNED',
-            summary: 'Documento constitutivo de la operación anual de RedIIA elevado al Consejo de Rectoría tras las primeras sesiones plenarias. Define la arquitectura mínima de nodos, el carácter consultivo y el cronograma de entregables trimestrales a 12 meses.',
+            meta: '30 de julio de 2026 · Red Institucional de Inteligencia Artificial (RedIIA) · En revisión por observaciones de vicerrectorías (CR-1136-2026)',
+            summary: 'Propuesta inicial de ruta de trabajo para el primer año de operación de la RedIIA elevada al Consejo de Rectoría. Conforme al acuerdo firme CR-1136-2026, este documento se encuentra en proceso de incorporación de observaciones de las vicerrectorías para su valoración y eventual aprobación.',
             bullets: [
-                'Consolida la naturaleza jurídica consultiva, recomendatoria y articuladora de RedIIA, sin crear plazas, presupuesto propio ni burocracia paralela.',
-                'Define los productos del primer año: mapa de iniciativas, guías y protocolos, matriz de umbrales de riesgo, manual del Sandbox institucional e informe anual.',
-                'Vincula el soporte técnico-documental inicial con el Programa Estrategia de Transformación Digital adscrito a Rectoría.'
+                'Plantea el carácter consultivo, recomendatorio y articulador de la RedIIA, sin crear nuevas unidades administrativas ni sustituir competencias de las vicerrectorías.',
+                'Propone líneas iniciales de acción en guías, protocolos, entorno controlado de pruebas (Nodo Sandbox) y articulación interáreas.',
+                'Debe leerse en conjunto con el acuerdo firme CR-1136-2026 del Consejo de Rectoría.'
             ]
         },
+
+        // --- VICERRECTORÍAS (por Vicerrectoría, solo documentos vinculados con RedIIA) ---
         {
             id: 'doc-marco-docencia',
-            cat: 'docencia',
+            cat: 'vicerrectorias',
+            type: 'pdf',
             tag: 'Vicerrectoría de Docencia · Mayo 2026',
             title: 'Marco de Aplicación para el Uso Pedagógico, Ético y Responsable de la IA en la Docencia',
             url: 'documentos/marco-aplicacion-ia-docencia-uned-2026.pdf',
             meta: 'Mayo 2026 · Vicerrectoría de Docencia UNED (REF.CONRE.665-2026 / ViD 316-2026)',
-            summary: 'Primer instrumento sectorial derivado de la Política de IA de la UNED. Operacionaliza los principios éticos en el diseño curricular, la mediación pedagógica a distancia, la evaluación de los aprendizajes y la declaración transparente de uso.',
+            summary: 'Instrumento normativo y pedagógico emitido por la Vicerrectoría de Docencia a partir de la Política Institucional de IA de la UNED. Orienta el diseño curricular, la mediación pedagógica a distancia, la evaluación de los aprendizajes y la declaración transparente de uso.',
             bullets: [
                 'Clasifica pedagógicamente el uso de IA en cuatro niveles: accesorio, relevante permitido con condiciones, sustantivo condicionado y no permitido.',
-                'Establece la intencionalidad pedagógica como punto de partida antes de autorizar o restringir herramientas de IA en una asignatura.',
-                'Protege la privacidad estudiantil y prohíbe exigir que el estudiantado ingrese datos personales sensibles en plataformas comerciales.'
+                'Establece la intencionalidad pedagógica como criterio central antes de autorizar o restringir herramientas de IA en una asignatura.',
+                'Resguarda la privacidad estudiantil y prohíbe exigir el ingreso de datos personales sensibles en plataformas comerciales externas.'
             ]
         },
         {
             id: 'doc-guia-docentes',
-            cat: 'docencia',
-            tag: 'Guía Práctica Profesorado · Mayo 2026',
+            cat: 'vicerrectorias',
+            type: 'pdf',
+            tag: 'Vicerrectoría de Docencia · Guía Profesorado',
             title: 'Guía Operativa para Personas Profesoras sobre Uso de IA en la UNED',
             url: 'documentos/guia-operativa-docentes-ia-uned-2026.pdf',
             meta: 'Mayo 2026 · Vicerrectoría de Docencia UNED',
-            summary: 'Instrumento práctico para cátedras y personas tutoras que traduce el Marco de Docencia en pautas concretas para diseñar orientaciones académicas, rúbricas, actividades de evaluación auténtica y acompañamiento estudiantil.',
+            summary: 'Instrumento práctico para cátedras y personas tutoras que traduce el Marco de Aplicación de Docencia en pautas concretas para orientaciones académicas, rúbricas, evaluación auténtica y acompañamiento estudiantil.',
             bullets: [
-                'Brinda plantillas de cláusulas y niveles de uso de IA para incluir explícitamente en las orientaciones académicas de cada curso.',
-                'Orienta sobre cómo rediseñar evaluaciones centradas en el proceso, la argumentación y la aplicación contextualizada.',
-                'Promueve la transparencia recíproca: el personal docente también declara cuándo utiliza IA para elaborar materiales didácticos.'
+                'Ofrece pautas y niveles claros de uso de IA para comunicar explícitamente en las orientaciones académicas de cada asignatura.',
+                'Orienta sobre el diseño de evaluaciones centradas en el proceso, el pensamiento crítico y la aplicación contextualizada.',
+                'Promueve la transparencia recíproca mediante la declaración explícita cuando se emplea IA en el apoyo a materiales didácticos.'
             ]
         },
         {
             id: 'doc-guia-estudiantes',
-            cat: 'docencia',
-            tag: 'Guía Práctica Estudiantado · Mayo 2026',
+            cat: 'vicerrectorias',
+            type: 'pdf',
+            tag: 'Vicerrectoría de Docencia · Guía Estudiantado',
             title: 'Guía para Personas Estudiantes sobre Uso Ético y Responsable de la IA',
             url: 'documentos/guia-estudiantes-ia-uned-2026.pdf',
             meta: 'Mayo 2026 · Vicerrectoría de Docencia UNED',
-            summary: 'Guía formativa dirigida a toda la población estudiantil de la UNED sobre cómo aprovechar la Inteligencia Artificial como aliada del aprendizaje a distancia sin comprometer la integridad académica ni el pensamiento propio.',
+            summary: 'Guía formativa dirigida a la población estudiantil de la UNED sobre cómo emplear herramientas de Inteligencia Artificial de manera ética, transparente y crítica sin sustituir el aprendizaje propio.',
             bullets: [
-                'Explica paso a paso cómo verificar datos y referencias para evitar alucinaciones («IA con criterio» / Supervisión Humana).',
-                'Enseña cómo declarar y citar transparentemente el uso de herramientas de IA generativa en tareas, proyectos y TFG según normas APA 7.',
-                'Aclara qué prácticas constituyen uso legítimo de apoyo y cuáles representan fraude o sustitución indebida del aprendizaje.'
+                'Explica cómo verificar información y fuentes para prevenir errores o invenciones generadas por sistemas algorítmicos.',
+                'Orienta sobre cómo declarar y referenciar explícitamente el uso de herramientas de IA en trabajos académicos conforme al principio de integridad compartida.',
+                'Clarifica prácticas de apoyo legítimo frente a conductas contrarias a la integridad académica.'
             ]
         },
-        {
-            id: 'doc-proifed',
-            cat: 'docencia',
-            tag: 'Investigación Educativa · PROIFED',
-            title: 'Declaración de Principios y Protocolo de IA · PROIFED UNED',
-            url: 'documentos/declaracion-principios-protocolo-ia-proifed-2026.pdf',
-            meta: 'Mayo 2026 · Programa de Investigación en Fundamentos de la Educación a Distancia (PROIFED)',
-            summary: 'Protocolo especializado sobre ética, autoría, revisión crítica y trazabilidad del uso de Inteligencia Artificial en investigaciones sobre educación superior a distancia.',
-            bullets: [
-                'Reafirma que las herramientas de IA nunca pueden figurar como coautoras de artículos, informes o productos científicos.',
-                'Exige declarar en la sección metodológica el modelo, versión y propósito exacto cuando se emplea IA en análisis o edición.',
-                'Resguarda la confidencialidad de datos primarios de investigación frente al entrenamiento de modelos externos.'
-            ]
-        },
-        {
-            id: 'doc-red-viva',
-            cat: 'gobernanza',
-            tag: 'Fundamento Teórico · Red Viva',
-            title: 'RedIIA como Red Viva y Gobernanza de IA en la UNED',
-            url: 'documentos/rediia-como-red-viva-2026.pdf',
-            meta: 'Agosto 2026 · Vicerrectoría de Planificación (VIPLAN) · RedIIA UNED',
-            summary: 'Desarrollo conceptual de la RedIIA como red de actantes donde la relación colaborativa es la unidad operativa mínima, articulando nodos permanentes y nodos temporales de misión.',
-            bullets: [
-                'Introduce los conceptos de actante, multiplexidad de roles y campos gravitacionales alineados con los 5 fines de la Política de IA.',
-                'Identifica y previene riesgos de gestión de red: centralización excesiva, participación nominal y formación de silos temáticos.',
-                'Propone indicadores relacionales de valor de red: densidad, fluidez, conexiones interáreas activadas y aprendizajes transferidos.'
-            ]
-        },
+
+        // --- CONTEXTO NACIONAL (ENIA, leyes vigentes y convenios; sin proyectos de ley) ---
         {
             id: 'doc-enia-micitt',
             cat: 'nacional',
-            tag: 'Estrategia Nacional IA · MICITT',
+            type: 'pdf',
+            tag: 'Contexto Nacional · ENIA · MICITT',
             title: 'Plan de Acción de la Estrategia Nacional de Inteligencia Artificial (ENIA 2025)',
             url: 'documentos/plan-accion-enia-micitt-2025.pdf',
-            meta: 'Agosto 2025 · Ministerio de Ciencia, Innovación, Tecnología y Telecomunicaciones (MICITT)',
-            summary: 'Marco estratégico nacional de Costa Rica sobre adopción ética, talento humano, infraestructura y gobernanza pública de la Inteligencia Artificial, con el cual se alinea la Función 5 de la RedIIA.',
+            meta: 'Agosto 2025 · Ministerio de Ciencia, Innovación, Tecnología y Telecomunicaciones (MICITT), Costa Rica',
+            summary: 'Instrumento de nivel meso de gobernanza de la Inteligencia Artificial en Costa Rica, citado explícitamente como referencia fundamental en la Política Institucional de IA de la UNED.',
             bullets: [
-                'Permite alinear los proyectos de investigación y extensión de la UNED con las prioridades nacionales de desarrollo digital.',
-                'Promueve la articulación entre universidades públicas, sector gubernamental y ciudadanía.',
-                'Sirve de referente externo para el subsistema S4 (Inteligencia y entorno) de la RedIIA.'
+                'Establece prioridades nacionales en talento humano, adopción ética, infraestructura digital y gobernanza pública de la IA.',
+                'Articula esfuerzos entre instituciones públicas, universidades estatales, sector productivo y ciudadanía.',
+                'Sirve como marco nacional de alineación para las acciones de vinculación e impacto social de la UNED.'
+            ]
+        },
+
+        // --- CONTEXTO MUNDIAL (UNESCO, Ley de IA de la UE, OCDE) ---
+        {
+            id: 'doc-unesco-2022',
+            cat: 'mundial',
+            type: 'external',
+            tag: 'Contexto Mundial · UNESCO',
+            title: 'Recomendación sobre la Ética de la Inteligencia Artificial (UNESCO)',
+            url: 'https://www.unesco.org/es/artificial-intelligence/recommendation-ethics',
+            org: 'Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO)',
+            meta: 'Adoptada en noviembre 2021 · Publicada en 2022 · Referente macro citado en la Política de IA UNED',
+            summary: 'Primer instrumento normativo mundial sobre la ética de la Inteligencia Artificial aprobado por unanimidad por los Estados miembros de la UNESCO. Constituye la primera referencia macro de la Política Institucional de Inteligencia Artificial de la UNED.',
+            bullets: [
+                'Establece valores y principios universales centrados en los derechos humanos, la equidad, la transparencia, la supervisión humana y la sostenibilidad ambiental.',
+                'Propone áreas de acción política en educación, investigación, gobernanza de datos, comunicación e información.',
+                'Respalda el pronunciamiento conjunto ICDE–UNESCO–Globethics (2024) sobre el futuro de la educación superior a distancia con IA.'
             ]
         },
         {
-            id: 'doc-ley-sandbox',
-            cat: 'nacional',
-            tag: 'Marco Legislativo · Exp. 23.919',
-            title: 'Dictamen Proyecto de Ley N.° 23.919 (Base Nacional de Sandboxes de IA)',
-            url: 'documentos/dictamen-proyecto-ley-23919-sandboxes-ia.pdf',
-            meta: 'Asamblea Legislativa de la República de Costa Rica · Expediente N.° 23.919',
-            summary: 'Antecedente legislativo nacional sobre espacios controlados de prueba regulatoria y tecnológica (Sandboxes), utilizado como insumo comparado para el diseño del Sandbox Institucional de IA de la UNED.',
+            id: 'doc-eu-ai-act',
+            cat: 'mundial',
+            type: 'external',
+            tag: 'Contexto Mundial · Unión Europea',
+            title: 'Reglamento (UE) 2024/1689 — Ley de Inteligencia Artificial de la Unión Europea (EU AI Act)',
+            url: 'https://eur-lex.europa.eu/eli/reg/2024/1689/oj',
+            org: 'Parlamento Europeo y Consejo de la Unión Europea (EUR-Lex)',
+            meta: 'Publicado en el Diario Oficial de la Unión Europea el 12 de julio de 2024 · Vigencia progresiva 2024–2027',
+            summary: 'Primer marco jurídico integral de alcance regional que regula los sistemas de Inteligencia Artificial según un enfoque basado en niveles de riesgo, obligaciones de transparencia, supervisión humana y espacios controlados de pruebas (sandboxes regulatorios).',
             bullets: [
-                'Fundamenta jurídicamente la experimentación controlada con salvaguardas explícitas de derechos fundamentales.',
-                'Establece criterios de elegibilidad, monitoreo continuo, transparencia y evaluación de salida para proyectos piloto.',
-                'Complementa el Manual de Gestión de Pilotos en Sandbox Institucional de IA de la RedIIA.'
+                'Clasifica los usos de IA según riesgo (inaceptable, alto riesgo, obligaciones de transparencia y riesgo mínimo), incluyendo salvaguardas específicas en el ámbito educativo.',
+                'Establece requisitos de alfabetización en IA, gobernanza de datos, trazabilidad y supervisión humana efectiva.',
+                'Sirve como referente internacional comparado para el diseño de salvaguardas y entornos controlados de experimentación.'
+            ]
+        },
+        {
+            id: 'doc-ocde-ia',
+            cat: 'mundial',
+            type: 'external',
+            tag: 'Contexto Mundial · OCDE',
+            title: 'Principios de la OCDE sobre la Inteligencia Artificial (Actualización 2024)',
+            url: 'https://oecd.ai/en/ai-principles',
+            org: 'Organización para la Cooperación y el Desarrollo Económicos (OCDE)',
+            meta: 'Adoptados en 2019 y actualizados en mayo de 2024 · Estándar internacional vinculante para países miembros (Costa Rica)',
+            summary: 'Estándar intergubernamental de referencia para una Inteligencia Artificial innovadora, confiable y respetuosa de los derechos humanos y los valores democráticos, relevante para Costa Rica como país miembro de la OCDE.',
+            bullets: [
+                'Define cinco principios basados en valores: crecimiento inclusivo y sostenibilidad, derechos humanos y valores democráticos, transparencia y explicabilidad, robustez/seguridad y rendición de cuentas.',
+                'Incorpora la actualización 2024 frente a sistemas de IA generativa y de propósito general, privacidad, integridad de la información y propiedad intelectual.',
+                'Provee recomendaciones de políticas públicas sobre inversión en investigación, ecosistemas digitales, desarrollo de capacidades y cooperación internacional.'
             ]
         }
     ];
 
-    function initApp() {
+    function initRepositorio() {
         var docListEl = document.getElementById('visor-doc-list');
+        if (!docListEl) return;
+
         var searchInput = document.getElementById('doc-search-input');
         var catBtns = document.querySelectorAll('.visor-cat-btn');
         var allCatBtn = document.querySelector('.visor-cat-btn[data-cat="all"]');
         var activeTitleEl = document.getElementById('visor-active-title');
         var openBtnEl = document.getElementById('visor-open-btn');
         var downloadBtnEl = document.getElementById('visor-download-btn');
-        var iframeEl = document.getElementById('visor-pdf-iframe');
+        var iframeBoxEl = document.getElementById('visor-iframe-box');
+        var externalBoxEl = document.getElementById('visor-external-box');
+        var externalOrgEl = document.getElementById('visor-external-org');
+        var externalTitleEl = document.getElementById('visor-external-title');
+        var externalMetaEl = document.getElementById('visor-external-meta');
+        var externalLinkEl = document.getElementById('visor-external-link');
+        var mobileNoteEl = document.getElementById('visor-mobile-note');
         var factualMetaEl = document.getElementById('informe-factual-meta');
         var factualSummaryEl = document.getElementById('informe-factual-summary');
         var factualBulletsEl = document.getElementById('informe-factual-bullets');
@@ -189,18 +232,84 @@
             allCatBtn.textContent = 'Todos (' + documentosRedIIA.length + ')';
         }
 
-        var currentCat = 'all';
-        var currentDocId = documentosRedIIA[0].id;
+        // Permitir selección inicial por parámetro URL (?cat=... o ?doc=...)
+        var params = new URLSearchParams(window.location.search);
+        var paramCat = params.get('cat');
+        var paramDoc = params.get('doc');
+        var validCats = ['all', 'acuerdos', 'vicerrectorias', 'nacional', 'mundial'];
+        var currentCat = validCats.indexOf(paramCat) !== -1 ? paramCat : 'all';
+        var initialDoc = documentosRedIIA[0];
+
+        if (paramDoc) {
+            for (var i = 0; i < documentosRedIIA.length; i += 1) {
+                if (documentosRedIIA[i].id === paramDoc) {
+                    initialDoc = documentosRedIIA[i];
+                    break;
+                }
+            }
+        } else if (currentCat !== 'all') {
+            for (var j = 0; j < documentosRedIIA.length; j += 1) {
+                if (documentosRedIIA[j].cat === currentCat) {
+                    initialDoc = documentosRedIIA[j];
+                    break;
+                }
+            }
+        }
+
+        var currentDocId = initialDoc.id;
 
         function selectDocument(doc) {
             currentDocId = doc.id;
             if (activeTitleEl) activeTitleEl.textContent = doc.title;
-            if (openBtnEl) openBtnEl.href = doc.url;
-            if (downloadBtnEl) downloadBtnEl.href = doc.url;
-            if (iframeEl) {
-                iframeEl.src = doc.url;
-                iframeEl.title = 'Visor PDF: ' + doc.title;
+
+            if (doc.type === 'external') {
+                if (openBtnEl) {
+                    openBtnEl.href = doc.url;
+                    openBtnEl.textContent = 'Abrir fuente oficial';
+                }
+                if (downloadBtnEl) {
+                    downloadBtnEl.setAttribute('hidden', '');
+                }
+                if (mobileNoteEl) {
+                    mobileNoteEl.setAttribute('hidden', '');
+                }
+                if (iframeBoxEl) {
+                    iframeBoxEl.textContent = '';
+                    iframeBoxEl.setAttribute('hidden', '');
+                }
+                if (externalBoxEl) {
+                    externalBoxEl.removeAttribute('hidden');
+                }
+                if (externalOrgEl) externalOrgEl.textContent = doc.org || doc.tag;
+                if (externalTitleEl) externalTitleEl.textContent = doc.title;
+                if (externalMetaEl) externalMetaEl.textContent = doc.meta;
+                if (externalLinkEl) externalLinkEl.href = doc.url;
+            } else {
+                if (openBtnEl) {
+                    openBtnEl.href = doc.url;
+                    openBtnEl.textContent = 'Abrir en pestaña';
+                }
+                if (downloadBtnEl) {
+                    downloadBtnEl.removeAttribute('hidden');
+                    downloadBtnEl.href = doc.url;
+                }
+                if (mobileNoteEl) {
+                    mobileNoteEl.removeAttribute('hidden');
+                }
+                if (externalBoxEl) {
+                    externalBoxEl.setAttribute('hidden', '');
+                }
+                if (iframeBoxEl) {
+                    iframeBoxEl.removeAttribute('hidden');
+                    iframeBoxEl.textContent = '';
+                    var newIframe = document.createElement('iframe');
+                    newIframe.id = 'visor-pdf-iframe';
+                    newIframe.src = doc.url;
+                    newIframe.title = 'Visor PDF: ' + doc.title;
+                    iframeBoxEl.appendChild(newIframe);
+                }
             }
+
             if (factualMetaEl) factualMetaEl.textContent = doc.meta;
             if (factualSummaryEl) factualSummaryEl.textContent = doc.summary;
             if (factualBulletsEl) {
@@ -212,11 +321,10 @@
                 });
             }
             renderDocList();
-            announceStatus('Documento cargado: ' + doc.title);
+            announceStatus('Documento seleccionado: ' + doc.title);
         }
 
         function renderDocList() {
-            if (!docListEl) return;
             var query = ((searchInput && searchInput.value) || '').trim().toLowerCase();
             docListEl.textContent = '';
             var filtered = documentosRedIIA.filter(function (d) {
@@ -262,7 +370,16 @@
         if (searchInput) {
             searchInput.addEventListener('input', renderDocList);
         }
+
         catBtns.forEach(function (btn) {
+            var btnCat = btn.getAttribute('data-cat');
+            if (btnCat === currentCat) {
+                btn.classList.add('active');
+                btn.setAttribute('aria-pressed', 'true');
+            } else {
+                btn.classList.remove('active');
+                btn.setAttribute('aria-pressed', 'false');
+            }
             btn.addEventListener('click', function () {
                 catBtns.forEach(function (b) {
                     b.classList.remove('active');
@@ -275,110 +392,11 @@
                 announceStatus('Categoría filtrada: ' + btn.textContent.trim());
             });
         });
-        renderDocList();
 
-        // 2. FILTRO DEL DIRECTORIO DE REPRESENTACIÓN INSTITUCIONAL REDIIA
-        var filterPills = document.querySelectorAll('.filter-pill');
-        var teamCards = document.querySelectorAll('.team-card');
-        filterPills.forEach(function (pill) {
-            pill.addEventListener('click', function () {
-                filterPills.forEach(function (p) {
-                    p.classList.remove('active');
-                    p.setAttribute('aria-pressed', 'false');
-                });
-                pill.classList.add('active');
-                pill.setAttribute('aria-pressed', 'true');
-                var filter = pill.getAttribute('data-filter');
-                var visibleCount = 0;
-                teamCards.forEach(function (card) {
-                    var roles = card.getAttribute('data-role') || '';
-                    if (filter === 'all' || roles.indexOf(filter) !== -1) {
-                        card.style.display = 'flex';
-                        visibleCount += 1;
-                    } else {
-                        card.style.display = 'none';
-                    }
-                });
-                announceStatus('Mostrando ' + visibleCount + ' representaciones en categoría ' + pill.textContent.trim());
-            });
-        });
+        selectDocument(initialDoc);
+    }
 
-        // 3. VERIFICADOR INTERACTIVO DE MATRIZ DE UMBRALES DE RIESGO (5 NIVELES · CONTRASTE AA/AAA)
-        var umbralCheckboxes = document.querySelectorAll('.umbral-checkbox');
-        var umbralBadge = document.getElementById('umbral-badge');
-        var umbralTitle = document.getElementById('umbral-title');
-        var umbralDesc = document.getElementById('umbral-desc');
-        var umbralAction = document.getElementById('umbral-action');
-        var umbralCard = document.getElementById('umbral-result-card');
-
-        var nivelesUmbral = {
-            1: {
-                badge: 'NIVEL 1 · BAJO RIESGO (USO ORDINARIO)',
-                color: '#065F46',
-                bg: '#E6F4EE',
-                title: 'Uso Exploratorio o Individual Autónomo',
-                desc: 'Su caso corresponde a uso exploratorio, apoyo de redacción, lluvia de ideas o consulta sin datos personales ni impacto institucional directo. No requiere trámite ante RedIIA.',
-                action: 'Aplicar las Guías Generales de Docencia/Estudiantes (Mayo 2026), verificar posibles alucinaciones («IA con criterio») y declarar el uso cuando corresponda según APA 7.'
-            },
-            2: {
-                badge: 'NIVEL 2 · RIESGO MODERADO (PROCESO INTERNO)',
-                color: '#075985',
-                bg: '#E0F2FE',
-                title: 'Uso Regular en Dependencia o Asignatura sin Decisiones Críticas',
-                desc: 'Se incorpora una herramienta de IA en el flujo de trabajo de una oficina o curso sin tratar datos personales sensibles ni automatizar calificaciones.',
-                action: 'Revisar lineamientos del Marco Docente o de la unidad, compartir la iniciativa en el Mapeo de RedIIA (Instrumento D) y mantener supervisión humana en cada entregable.'
-            },
-            3: {
-                badge: 'NIVEL 3 · RIESGO ALTO (DATOS, PI O EVALUACIÓN)',
-                color: '#7C2D12',
-                bg: '#FEF3C7',
-                title: 'Activación de Orientación Técnica y Salvaguardas Específicas',
-                desc: 'La iniciativa involucra datos personales (Ley N.° 8968), obras o manuscritos inéditos (Ley N.° 6683 / EUNED) o incide en la evaluación del aprendizaje estudiantil.',
-                action: 'Solicitar acompañamiento técnico a RedIIA (rediia@uned.ac.cr) para aplicar cláusulas de anonimización, consentimiento informado, Semáforo Docente o Protocolo EUNED v2.0.'
-            },
-            4: {
-                badge: 'NIVEL 4 · ALCANCE INSTITUCIONAL (SANDBOX IA)',
-                color: '#581C87',
-                bg: '#F3E8FF',
-                title: 'Ingreso Recomendado al Sandbox Institucional de IA',
-                desc: 'Requiere integración con sistemas informáticos de la UNED, licenciamiento transversal o despliegue piloto multi-unidad.',
-                action: 'Inscribir un Nodo Temático y postular el piloto al Sandbox Institucional de IA (3 fases: protocolo de pruebas, ejecución controlada con DTIC y evaluación de KPIs).'
-            },
-            5: {
-                badge: 'NIVEL 5 · RIESGO CRÍTICO (GOBERNANZA SUPERIOR)',
-                color: '#991B1B',
-                bg: '#FEE2E2',
-                title: 'Elevación Técnica a Rectoría / CONRE con Dictamen Integral',
-                desc: 'Implica decisiones automatizadas con impacto directo sobre derechos fundamentales estudiantiles o laborales, seguridad informática crítica o continuidad del servicio público.',
-                action: 'Requiere valoración interdisciplinaria obligatoria (Núcleo Gestor + Oficina Jurídica + DTIC) y acuerdo formal de la autoridad superior competente (Rectoría / CONRE).'
-            }
-        };
-
-        function updateUmbralLevel() {
-            var maxLevel = 1;
-            umbralCheckboxes.forEach(function (cb) {
-                if (cb.checked) {
-                    var val = parseInt(cb.value, 10);
-                    if (val > maxLevel) maxLevel = val;
-                }
-            });
-            var info = nivelesUmbral[maxLevel];
-            if (umbralBadge) {
-                umbralBadge.textContent = info.badge;
-                umbralBadge.style.background = info.bg;
-                umbralBadge.style.color = info.color;
-            }
-            if (umbralCard) umbralCard.style.borderTopColor = info.color;
-            if (umbralTitle) umbralTitle.textContent = info.title;
-            if (umbralDesc) umbralDesc.textContent = info.desc;
-            if (umbralAction) umbralAction.textContent = info.action;
-        }
-
-        umbralCheckboxes.forEach(function (cb) {
-            cb.addEventListener('change', updateUmbralLevel);
-        });
-
-        // 4. COPIADO DE CITA APA 7 Y CORREO OFICIAL AL PORTAPAPELES (con fallback local)
+    function initCopyButtons() {
         var copyApaBtn = document.getElementById('copy-apa-btn');
         var apaTextEl = document.getElementById('apa-citation-text');
         if (copyApaBtn && apaTextEl) {
@@ -400,68 +418,48 @@
                     copyEmailBtn.textContent = 'Correo copiado';
                     announceStatus('Correo institucional rediia@uned.ac.cr copiado al portapapeles');
                     window.setTimeout(function () {
-                        copyEmailBtn.textContent = 'Copiar Correo';
+                        copyEmailBtn.textContent = 'Copiar correo';
                     }, 2600);
                 });
             });
         }
+    }
 
-        // 5. MENÚ DESPLEGABLE ACCESIBLE "RECURSOS" Y MENÚ MÓVIL RESPONSIVE
-        var dropdown = document.getElementById('nav-recursos-dropdown');
-        var dropdownBtn = document.getElementById('nav-recursos-btn');
-        if (dropdown && dropdownBtn) {
-            dropdownBtn.addEventListener('click', function (e) {
-                e.stopPropagation();
-                var isOpen = dropdown.classList.toggle('open');
-                dropdownBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-            });
-            dropdown.querySelectorAll('a').forEach(function (itemLink) {
-                itemLink.addEventListener('click', function () {
-                    dropdown.classList.remove('open');
-                    dropdownBtn.setAttribute('aria-expanded', 'false');
-                });
-            });
-            document.addEventListener('click', function (e) {
-                if (!dropdown.contains(e.target)) {
-                    dropdown.classList.remove('open');
-                    dropdownBtn.setAttribute('aria-expanded', 'false');
-                }
-            });
-            document.addEventListener('keydown', function (e) {
-                if (e.key === 'Escape' && dropdown.classList.contains('open')) {
-                    dropdown.classList.remove('open');
-                    dropdownBtn.setAttribute('aria-expanded', 'false');
-                    dropdownBtn.focus();
-                }
-            });
-        }
-
+    function initMobileNav() {
         var mobileMenuBtn = document.getElementById('mobile-menu-toggle');
         var headerNav = document.getElementById('header-main-nav');
-        if (mobileMenuBtn && headerNav) {
-            mobileMenuBtn.addEventListener('click', function () {
-                var isOpen = headerNav.classList.toggle('mobile-open');
-                mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-                mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
-            });
-            headerNav.querySelectorAll('a').forEach(function (link) {
-                link.addEventListener('click', function () {
-                    if (headerNav.classList.contains('mobile-open')) {
-                        headerNav.classList.remove('mobile-open');
-                        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-                        mobileMenuBtn.setAttribute('aria-label', 'Abrir menú de navegación');
-                    }
-                });
-            });
-            document.addEventListener('keydown', function (e) {
-                if (e.key === 'Escape' && headerNav.classList.contains('mobile-open')) {
+        if (!mobileMenuBtn || !headerNav) return;
+
+        mobileMenuBtn.addEventListener('click', function () {
+            var isOpen = headerNav.classList.toggle('mobile-open');
+            mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Cerrar menú de navegación' : 'Abrir menú de navegación');
+        });
+
+        headerNav.querySelectorAll('a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                if (headerNav.classList.contains('mobile-open')) {
                     headerNav.classList.remove('mobile-open');
                     mobileMenuBtn.setAttribute('aria-expanded', 'false');
                     mobileMenuBtn.setAttribute('aria-label', 'Abrir menú de navegación');
-                    mobileMenuBtn.focus();
                 }
             });
-        }
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && headerNav.classList.contains('mobile-open')) {
+                headerNav.classList.remove('mobile-open');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+                mobileMenuBtn.setAttribute('aria-label', 'Abrir menú de navegación');
+                mobileMenuBtn.focus();
+            }
+        });
+    }
+
+    function initApp() {
+        initRepositorio();
+        initCopyButtons();
+        initMobileNav();
     }
 
     if (document.readyState === 'loading') {

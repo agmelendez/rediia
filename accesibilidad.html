@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Declaración de Accesibilidad Web (Ley N.° 7600 y WCAG 2.1 AA) | RedIIA UNED Costa Rica</title>
     <meta name="description" content="Declaración oficial de accesibilidad universal del sitio web de la Red Institucional de Inteligencia Artificial (RedIIA) de la Universidad Estatal a Distancia (UNED) de Costa Rica, en cumplimiento de la Ley N.° 7600 y el estándar W3C WCAG 2.1 Nivel AA.">
-    <meta name="author" content="RedIIA · Rectoría y Transformación Digital · UNED Costa Rica">
+    <meta name="author" content="Red Institucional de Inteligencia Artificial (RedIIA) · Universidad Estatal a Distancia (UNED) Costa Rica">
     <meta name="theme-color" content="#0C2558">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data:; frame-src 'self'; object-src 'self'; base-uri 'self'; form-action 'self';">
@@ -27,7 +27,7 @@
     <div id="a11y-live-region" class="a11y-sr-only" aria-live="polite" aria-atomic="true"></div>
     <div id="a11y-reading-guide" aria-hidden="true"></div>
 
-    <!-- ===== ENCABEZADO INSTITUCIONAL UNED (TOP INSTITUCIONAL + CABECERA REDIIA) ===== -->
+    <!-- ===== ENCABEZADO INSTITUCIONAL UNED ===== -->
     <header class="site-header">
         <div class="uned-top-bar">
             <div class="uned-top-bar-inner">
@@ -41,7 +41,7 @@
                 </a>
                 <nav class="uned-top-nav" aria-label="Enlaces institucionales UNED">
                     <a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">Sitio oficial UNED</a>
-                    <a href="index.html">Inicio RedIIA</a>
+                    <a href="accesibilidad.html" aria-current="page">Accesibilidad</a>
                     <a href="llms.txt" target="_blank" rel="noopener noreferrer">llms.txt</a>
                     <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a>
                 </nav>
@@ -49,16 +49,28 @@
         </div>
 
         <div class="header-main">
-            <a href="index.html" class="site-brand" aria-label="Volver al inicio del sitio RedIIA UNED">
+            <a href="index.html" class="site-brand" aria-label="RedIIA · Red Institucional de Inteligencia Artificial - Ir al inicio">
                 <span class="rediia-logo-frame">
                     <img src="assets/img/logo-rediia.png" alt="Isotipo RedIIA" class="logo-rediia" width="85" height="46">
                 </span>
                 <span class="site-brand-text">
                     <span class="site-brand-title">RedIIA</span>
-                    <span class="site-brand-subtitle">Red Institucional de Inteligencia Artificial &middot; Rectoría UNED</span>
+                    <span class="site-brand-subtitle">Red Institucional de Inteligencia Artificial &middot; UNED Costa Rica</span>
                 </span>
             </a>
-            <a href="index.html" class="btn-primary">&larr; Volver al Sitio Principal</a>
+
+            <button type="button" class="mobile-menu-toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="header-main-nav" aria-label="Abrir menú de navegación">
+                <span aria-hidden="true">&#9776;</span> Menú
+            </button>
+
+            <nav class="header-nav" id="header-main-nav" aria-label="Navegación principal de RedIIA">
+                <a href="quienes-somos.html">Quiénes somos</a>
+                <a href="principios-y-protocolos.html">Principios y protocolos</a>
+                <a href="nodos-tematicos.html">Nodos Temáticos</a>
+                <a href="nodo-sandbox.html">Nodo Sandbox</a>
+                <a href="repositorio.html">Repositorio</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
         </div>
     </header>
 
@@ -71,7 +83,7 @@
         <div class="a11y-page-container">
             <article class="content-card">
                 <h2>1. Compromiso Institucional y Nivel de Conformidad</h2>
-                <p>La <strong>Universidad Estatal a Distancia (UNED)</strong> y la <strong>Red Institucional de Inteligencia Artificial (RedIIA)</strong>, adscrita a la Rectoría y vinculada al Programa Estrategia de Transformación Digital, trabajan para que este sitio sea perceptible, operable, comprensible y robusto para todas las personas usuarias, independientemente de sus capacidades sensoriales, motrices o cognitivas.</p>
+                <p>La <strong>Universidad Estatal a Distancia (UNED)</strong> y la <strong>Red Institucional de Inteligencia Artificial (RedIIA)</strong> trabajan para que este sitio sea perceptible, operable, comprensible y robusto para todas las personas usuarias, independientemente de sus capacidades sensoriales, motrices o cognitivas.</p>
                 <p>Este sitio web se desarrolla con apego al estándar internacional <strong>W3C WCAG 2.1 Nivel AA</strong> (contrastes de texto verificados superiores a 6.5:1, bordes de controles superiores a 4.5:1, jerarquía semántica de encabezados, navegación por teclado y diseño adaptable) y cumple con el marco normativo nacional e institucional vigente: <strong>Ley N.° 7600</strong>, <strong>Ley N.° 10554</strong>, <strong>Ley N.° 8968</strong>, <strong>Ley N.° 8292</strong>, <strong>Acuerdo del Consejo de Rectoría 498-2014</strong>, <strong>PUNED REC 03</strong> y <strong>PUNED VP 01</strong>.</p>
             </article>
 
@@ -157,12 +169,14 @@
                         <tbody>
                             <tr><td><kbd>Alt</kbd> + <kbd>A</kbd></td><td>Abrir o cerrar el Panel de Accesibilidad Universal.</td></tr>
                             <tr><td><kbd>Alt</kbd> + <kbd>S</kbd></td><td>Saltar directamente al contenido principal (<code>#main-content</code>).</td></tr>
-                            <tr><td><kbd>Alt</kbd> + <kbd>1</kbd></td><td>Ir a la sección <strong>Quiénes Somos y Gobernanza en Red</strong>.</td></tr>
-                            <tr><td><kbd>Alt</kbd> + <kbd>2</kbd></td><td>Ir a la sección <strong>Normativa y 9 Principios Éticos</strong>.</td></tr>
-                            <tr><td><kbd>Alt</kbd> + <kbd>3</kbd></td><td>Ir a la sección <strong>Grupos de Trabajo (Nodos Temáticos y Sandbox)</strong>.</td></tr>
-                            <tr><td><kbd>Alt</kbd> + <kbd>4</kbd></td><td>Ir al <strong>Repositorio y Visor de Documentos Oficiales</strong>.</td></tr>
-                            <tr><td><kbd>Alt</kbd> + <kbd>5</kbd></td><td>Ir al <strong>Canal de Slack RedIIA, Servicios y Contacto Oficial</strong>.</td></tr>
-                            <tr><td><kbd>Esc</kbd></td><td>Cerrar cualquier menú desplegable, panel asistivo o navegación móvil abierta.</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>0</kbd></td><td>Ir a la página de <strong>Inicio</strong> (<code>index.html</code>).</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>1</kbd></td><td>Ir a la página <strong>Quiénes somos</strong> (<code>quienes-somos.html</code>).</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>2</kbd></td><td>Ir a la página <strong>Principios y protocolos</strong> (<code>principios-y-protocolos.html</code>).</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>3</kbd></td><td>Ir a la página <strong>Nodos Temáticos</strong> (<code>nodos-tematicos.html</code>).</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>4</kbd></td><td>Ir a la página <strong>Nodo Sandbox</strong> (<code>nodo-sandbox.html</code>).</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>5</kbd></td><td>Ir al <strong>Repositorio</strong> (<code>repositorio.html</code>).</td></tr>
+                            <tr><td><kbd>Alt</kbd> + <kbd>6</kbd></td><td>Ir a <strong>Contacto y Preguntas Frecuentes</strong> (<code>contacto.html</code>).</td></tr>
+                            <tr><td><kbd>Esc</kbd></td><td>Cerrar cualquier panel asistivo o menú móvil abierto.</td></tr>
                         </tbody>
                     </table>
                 </div>
@@ -170,33 +184,80 @@
 
             <article class="content-card">
                 <h2>4. Canal Oficial de Retroalimentación y Soporte de Accesibilidad</h2>
-                <p>Si encuentra alguna barrera de acceso o requiere algún documento del repositorio de RedIIA en un formato alternativo accesible, puede comunicarse directamente con el Núcleo Gestor de la RedIIA:</p>
+                <p>Si encuentra alguna barrera de acceso o requiere algún documento del repositorio de RedIIA en un formato alternativo accesible, puede comunicarse directamente con el Nodo Gestor de la RedIIA:</p>
                 <ul class="prose-list">
                     <li><strong>Correo Electrónico Oficial RedIIA:</strong> <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a></li>
                     <li><strong>Central Telefónica UNED:</strong> +506 2527-2000</li>
                     <li><strong>Sitio oficial institucional:</strong> <a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">www.uned.ac.cr</a></li>
-                    <li><strong>Adscripción Institucional:</strong> Rectoría UNED &middot; Programa Estrategia de Transformación Digital, Mercedes de Montes de Oca, San José, Costa Rica.</li>
-                    <li><strong>Fecha de última revisión de accesibilidad:</strong> 2 de diciembre de 2026.</li>
+                    <li><strong>Institución:</strong> Universidad Estatal a Distancia (UNED), Mercedes de Montes de Oca, San José, Costa Rica.</li>
+                    <li><strong>Fecha de última revisión de accesibilidad:</strong> 14 de diciembre de 2026.</li>
                 </ul>
             </article>
         </div>
     </main>
 
+    <!-- ===== PIE DE PÁGINA INSTITUCIONAL UNED ===== -->
     <footer class="footer">
-        <h2 class="a11y-sr-only">Información legal y enlaces institucionales</h2>
+        <h2 class="a11y-sr-only">Información institucional, enlaces oficiales y marco normativo de la UNED</h2>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3>RedIIA &middot; UNED Costa Rica</h3>
+                <p>Mecanismo institucional de articulación transversal y gobernanza distribuida para el uso, adopción y desarrollo ético de la Inteligencia Artificial en la Universidad Estatal a Distancia.</p>
+                <p class="mt-1">Vinculación operativa con la Estrategia de Transformación Digital y articulación horizontal con todas las Vicerrectorías, Escuelas, Sedes y dependencias administrativas.</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Secciones del Sitio</h3>
+                <ul>
+                    <li><a href="index.html">Inicio y 5 funciones claves</a></li>
+                    <li><a href="quienes-somos.html">Quiénes somos y directorio</a></li>
+                    <li><a href="principios-y-protocolos.html">Principios y protocolos</a></li>
+                    <li><a href="nodos-tematicos.html">Nodos Temáticos</a></li>
+                    <li><a href="nodo-sandbox.html">Nodo Sandbox</a></li>
+                    <li><a href="repositorio.html">Repositorio documental</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Sitio Oficial UNED y Recursos</h3>
+                <ul>
+                    <li><a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">Sitio oficial UNED (www.uned.ac.cr)</a></li>
+                    <li><a href="accesibilidad.html">Declaración de Accesibilidad (Ley 7600)</a></li>
+                    <li><a href="contacto.html">Contacto y Preguntas Frecuentes</a></li>
+                    <li><a href="llms.txt" target="_blank" rel="noopener noreferrer">Archivo Semántico /llms.txt (GEO/LLMO)</a></li>
+                    <li><a href="sitemap.xml" target="_blank" rel="noopener noreferrer">Mapa del Sitio (sitemap.xml)</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contacto Oficial y Privacidad</h3>
+                <p><strong>Correo Oficial:</strong> <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a></p>
+                <p><strong>Teléfono Central UNED:</strong> +506 2527-2000</p>
+                <p class="mt-1">
+                    <strong>Protección de Datos (Ley N.° 8968):</strong> Los datos tratados en consultas e inscripciones tienen finalidad exclusivamente académica e institucional. Derechos ARCO mediante <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a>
+                </p>
+            </div>
+        </div>
+
         <div class="footer-legal-strip">
             <div>
-                <p>&copy; 2026 Universidad Estatal a Distancia (UNED) &middot; Red Institucional de Inteligencia Artificial (RedIIA) &middot; <a href="mailto:rediia@uned.ac.cr">rediia@uned.ac.cr</a> &middot; <a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">www.uned.ac.cr</a></p>
-                <p class="mt-1">Cumplimiento normativo: Ley N.° 10554, Ley N.° 7600 (WCAG 2.1 Nivel AA), Ley N.° 8968, Ley N.° 8292, Ley N.° 6683, Acuerdo CONRE 498-2014, PUNED REC 03 y PUNED VP 01.</p>
+                <p>&copy; 2026 Universidad Estatal a Distancia (UNED) &middot; Costa Rica (<a href="https://www.uned.ac.cr" target="_blank" rel="noopener noreferrer">www.uned.ac.cr</a>). Última actualización: 14 de diciembre de 2026.</p>
+                <p class="mt-1">Marco normativo aplicable: Ley N.° 10554, Ley N.° 7600 (WCAG 2.1 Nivel AA), Ley N.° 8968, Ley N.° 8292, Ley N.° 6683, Acuerdo CONRE 498-2014, PUNED REC 03, PUNED VP 01 y Reglamento de Uso de Recursos Informáticos.</p>
             </div>
             <div>
                 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es" target="_blank" rel="license noopener noreferrer" class="footer-cc-link">
-                    CC BY-NC-SA 4.0 Internacional (Ley N.° 6683)
+                    <svg width="88" height="31" viewBox="0 0 88 31" role="img" aria-label="Licencia Creative Commons BY-NC-SA 4.0" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="88" height="31" rx="4" fill="#163E8F" stroke="#FFFFFF" stroke-width="1.5"/>
+                        <text x="10" y="20" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="11" font-weight="700">CC</text>
+                        <text x="31" y="19" fill="#E8EEF9" font-family="Arial, sans-serif" font-size="9" font-weight="700">BY-NC-SA</text>
+                    </svg>
+                    <span>CC BY-NC-SA 4.0 Internacional (Ley N.° 6683)</span>
                 </a>
             </div>
         </div>
     </footer>
 
     <script src="assets/js/a11y-widget.js" defer></script>
+    <script src="assets/js/rediia-app.js" defer></script>
 </body>
 </html>
